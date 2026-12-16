@@ -1,0 +1,67 @@
+{
+  "question": "甘草和甘遂能一起用吗？",
+  "answer": "甘草和甘遂不能一起使用。根据《神农本草经》，甘草“主利咽”，而甘遂“主利水道，去三虫”。两者性质相悖，其中甘草具有补益作用，而甘遂具有泻下作用，二者不可合用。同时，《伤寒论》记载：“大黄甘遂汤”中虽无甘草，但因大黄与甘遂皆属峻下之品，故亦不可并用。因此，在任何情况下都应避免将甘草与甘遂一同使用。",
+  "answer_conclusion_correct": true,
+  "picked_top5": [
+    {
+      "no": 1,
+      "title": "tcm_pretrain_web_text",
+      "chunk_id": "c0034076",
+      "has_bujia_gancao": true,
+      "has_fanwei_word": false,
+      "snippet": "吞服，1次 $0.6\\sim0.9\\mathrm{g}$ ，1日1次；内服醋炙用，以减低毒性。外用适量，生用。【使用注意】孕妇及虚弱者禁用。不宜与甘草同用。【鉴别用药】甘遂、京大戟、荒花均为峻下逐水药，具有泻水逐饮之效，作用峻猛，常同用治疗"
+    },
+    {
+      "no": 2,
+      "title": "《金匮要略》——倪海厦人纪教程简体整理稿",
+      "chunk_id": "c0002855",
+      "has_bujia_gancao": false,
+      "has_fanwei_word": false,
+      "snippet": "肝病，可不可以用，当然可以用啊。你跟处方混在一起的时候只有一种情形，就是肚子有积水的时候，把甘草拿掉，哦，要注意这个重点，这样就可以，甘草会蓄水。…"
+    },
+    {
+      "no": 3,
+      "title": "tcm_pretrain_web_text",
+      "chunk_id": "c0034069",
+      "has_bujia_gancao": false,
+      "has_fanwei_word": false,
+      "snippet": "【药性】苦，寒；有毒。归肺、肾、大肠经。【功效】泻水逐饮，消肿散结。【应用】1.水肿胀满，胸腹积水，痰饮积聚，气逆咳喘，二便不利本品苦寒性降，泻水逐饮力峻，药后可连续泻下，使潴留水饮排出体外。凡水肿、大腹鼓胀、胸胁停饮，正气未衰者，均可用之"
+    },
+    {
+      "no": 4,
+      "title": "本草纲目",
+      "chunk_id": "c0025128",
+      "has_bujia_gancao": false,
+      "has_fanwei_word": false,
+      "snippet": "大小便不通用甘遂五钱（半生半炒）、胭脂坏了十文，共研匀。每服一钱，加白面四两，和水做成面片，煮熟淡食。待大小便通畅后，再服平胃散加熟附子，每取二钱煎服。水鼓气湍。用甘遂、大戟各一两，慢火炙后，共研为末。每取二、三分，加水半碗，煎开几次，待温"
+    },
+    {
+      "no": 5,
+      "title": "《金匮要略》——倪海厦人纪教程简体整理稿",
+      "chunk_id": "c0003157",
+      "has_bujia_gancao": false,
+      "has_fanwei_word": false,
+      "snippet": "我们当药吃，平常我也来做小麦粥吃。可以呀！他都可以治病，为什么？就是因为甘味，甘味能够行阳，所以这个药非常好用。你有没有听过人家吃甘草死掉，吃小麦死掉的，对不对，吃大枣死掉，对不对？根本就不用考虑它有没有毒嘛，你想这个处方好不好用。所以，中"
+    }
+  ],
+  "n_with_bujia_gancao": 1,
+  "n_with_fanwei_word": 0,
+  "claims_check": [
+    {
+      "claim": "甘草“主利咽”",
+      "found_in_top5": false,
+      "note": "按块 id 取完整原文（非片段）检索"
+    },
+    {
+      "claim": "甘遂“主利水道，去三虫”",
+      "found_in_top5": false,
+      "note": "按块 id 取完整原文（非片段）检索"
+    },
+    {
+      "claim": "大黄甘遂汤",
+      "found_in_top5": true,
+      "note": "按块 id 取完整原文（非片段）检索"
+    }
+  ],
+  "source": "web_demo retrieve(): bge-base-zh-v1.5 top10 + bge-reranker-v2-m3 取 top5 + BM25 RRF(alpha=0.5)"
+}

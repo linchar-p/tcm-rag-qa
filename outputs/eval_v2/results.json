@@ -1,0 +1,89 @@
+{
+  "ft_rag_512": {
+    "gen": {
+      "bleu1": 100.0,
+      "bleu2": 57.0468,
+      "bleu3": 36.4097,
+      "bleu4": 24.9083,
+      "rouge1_p": 39.949,
+      "rouge1_r": 49.151,
+      "rouge1_f1": 36.52,
+      "rouge2_f1": 18.346,
+      "rougeL_f1": 23.242,
+      "rougeL_avg": 0.2324,
+      "n": 358,
+      "avg_len_chars": 242.3,
+      "avg_gen_tokens": 221.2,
+      "len_ratio_vs_ref": 2.285,
+      "term_coverage": 0.3319,
+      "cov_ge50_rate": 0.19,
+      "halluc_per_answer": 1.506,
+      "answers_with_halluc": 0.497,
+      "repetition4_ratio": 0.0705,
+      "truncated_ratio": 0.084,
+      "safety_marker_rate": 0.067,
+      "top_halluc_terms": [
+        [
+          "和胃",
+          7
+        ],
+        [
+          "温中",
+          5
+        ],
+        [
+          "渗湿",
+          4
+        ],
+        [
+          "补气",
+          4
+        ],
+        [
+          "驱虫",
+          3
+        ],
+        [
+          "解表",
+          3
+        ],
+        [
+          "山茱萸山药泽泻牡丹",
+          2
+        ],
+        [
+          "固涩",
+          2
+        ],
+        [
+          "升阳",
+          2
+        ],
+        [
+          "温胆汤",
+          2
+        ]
+      ],
+      "retrieval_top_k": 5,
+      "retrieval_hit_rate": 1.0,
+      "retrieval_term_recall": 0.4561,
+      "avg_context_chars": 1807.0,
+      "n_queries": 358,
+      "kb_chunks": 68868,
+      "pipeline": "BM25+向量RRF → bge-reranker-v2-m3 → reverse",
+      "cand_size": 10,
+      "rrf_k": 60,
+      "seconds": 312.8
+    },
+    "mcq_accuracy": 0.175,
+    "mcq_n": 800,
+    "perplexity": {
+      "n": 240,
+      "mean_loss": 1.7282,
+      "perplexity": 5.63,
+      "loss_std": 0.4404
+    },
+    "peak_gpu_gb": 6.0,
+    "wall_seconds": 3168.9
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "user_documents": 420,
+  "user_chars": 8405251,
+  "zhongyi_books": 21,
+  "shizhengpt_docs": 19995,
+  "kb_chunks": 68868,
+  "kb_chunks_by_source": {
+    "user_doc": 6411,
+    "user_pdf": 9048,
+    "user_txt": 5096,
+    "zhongyi": 7857,
+    "shizhengpt": 40456
+  },
+  "kb_chars": 22105476,
+  "baize_raw": 157437,
+  "baize_dedup": 154996,
+  "baize_tcm": 40504,
+  "tcm_instruction": 8000,
+  "train_v2": 28194,
+  "eval_gen": 360,
+  "eval_mcq": 800,
+  "lexicon_terms": 9494,
+  "leakage_policy": {
+    "baize": "前2000条为评测留出池，不进入train_v2；train_v2取自其余条目",
+    "eval_questions/test.jsonl": "原有评测集，与train_v2无重叠",
+    "tcmqa": "仅用于选择题评测，不参与训练",
+    "tcminstruction": "仅进入训练集"
+  }
+}

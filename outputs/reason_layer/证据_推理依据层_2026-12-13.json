@@ -1,0 +1,7287 @@
+{
+ "built_at": "2026-12-13",
+ "syndrome_kb": {
+  "n_entries": 283,
+  "n_with_tp": 263,
+  "n_with_diseases": 42
+ },
+ "contra": {
+  "n_rules": 12,
+  "n_pairs": 289
+ },
+ "trace": [
+  {
+   "thresh": 0.2,
+   "n_answers": 358,
+   "n_claim": 707,
+   "n_supported": 516,
+   "coverage": 0.7298,
+   "mean_coverage_per_answer": 0.7123,
+   "unsupported_examples": [
+    {
+     "qid": "B0001",
+     "sent": "胃喘与胃虚喘主要的区别在于病机：胃喘属实证，以痰浊、宿食、气滞、瘀血、湿热等实邪内伏于胃脘，肺失宣降为特征；"
+    },
+    {
+     "qid": "B0001",
+     "sent": "胃虚喘属虚证，以肺气虚、脾阳虚、肾阳虚等虚证为特点。"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「知母」苦寒降泄，清泻肺胃实热，与麻黄相须为用；"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「黄芩」苦寒，清热燥湿，助知母泻肺胃实热；"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「大黄」苦寒，攻逐瘀热，荡涤肠胃蓄热，共为臣药。"
+    },
+    {
+     "qid": "B0004",
+     "sent": "因为皮肤病往往涉及内外两方面因素，外感六淫（风、寒、暑、湿、燥、火）直接侵犯人体，导致气血凝滞、营卫失调，出现红肿热痛等症状；"
+    },
+    {
+     "qid": "B0004",
+     "sent": "同时，情绪波动、饮食不当、劳逸失度等因素也会损伤正气，使病情迁延难愈。"
+    },
+    {
+     "qid": "B0004",
+     "sent": "因此，治疗时应内外同治，标本兼护，才能取得良好的疗效。"
+    },
+    {
+     "qid": "B0005",
+     "sent": "舟楫之剂主要功效：活血祛瘀、行气宽胸、软坚散结。"
+    },
+    {
+     "qid": "B0005",
+     "sent": "常用于治疗：瘀血经闭、跌扑损伤、胸痹心痛、痞满胀痛、痰饮喘咳、瘿瘤瘰疬等症。"
+    },
+    {
+     "qid": "B0010",
+     "sent": "「隔三之治」针对癃闭的具体治法：补中益气汤。"
+    },
+    {
+     "qid": "B0013",
+     "sent": "根据资料，阴虚发热的典型症状包括：午后潮热、五心烦热、盗汗遗精、口燥咽干、手足心热、舌红少苔、脉细数。"
+    }
+   ],
+   "per_answer": [
+    {
+     "qid": "B0000",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0001",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0002",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0003",
+     "n_claim": 6,
+     "n_supported": 3,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0004",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0005",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0006",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0007",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0008",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0009",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0010",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0011",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0012",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0013",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0014",
+     "n_claim": 6,
+     "n_supported": 5,
+     "coverage": 0.8333
+    },
+    {
+     "qid": "B0015",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0016",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0017",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0018",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0019",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0020",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0021",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0022",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0023",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0024",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0025",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0026",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0027",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0028",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0029",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0030",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0031",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0032",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0033",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0034",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0035",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0036",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0037",
+     "n_claim": 8,
+     "n_supported": 3,
+     "coverage": 0.375
+    },
+    {
+     "qid": "B0038",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0039",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0040",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0041",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0042",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0043",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0044",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0045",
+     "n_claim": 10,
+     "n_supported": 6,
+     "coverage": 0.6
+    },
+    {
+     "qid": "B0046",
+     "n_claim": 4,
+     "n_supported": 1,
+     "coverage": 0.25
+    },
+    {
+     "qid": "B0047",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0048",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0049",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0050",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0051",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0052",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0053",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0054",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0055",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0056",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0057",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0058",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0059",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0060",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0061",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0062",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0063",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0064",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0065",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0066",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0067",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0068",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0069",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0070",
+     "n_claim": 4,
+     "n_supported": 1,
+     "coverage": 0.25
+    },
+    {
+     "qid": "B0071",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0072",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0073",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0074",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0075",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0076",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0077",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0078",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0079",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0080",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0081",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0082",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0083",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0084",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0085",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0086",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0087",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0088",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0089",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0090",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0091",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0092",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0093",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0094",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0095",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0096",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0097",
+     "n_claim": 5,
+     "n_supported": 3,
+     "coverage": 0.6
+    },
+    {
+     "qid": "B0098",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0099",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0100",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0101",
+     "n_claim": 12,
+     "n_supported": 12,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0102",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0103",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0104",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0105",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0106",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0108",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0109",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0110",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0111",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0112",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0113",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0114",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0115",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "B0116",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0117",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0118",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0119",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0120",
+     "n_claim": 5,
+     "n_supported": 3,
+     "coverage": 0.6
+    },
+    {
+     "qid": "B0121",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0122",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0123",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0124",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0125",
+     "n_claim": 7,
+     "n_supported": 1,
+     "coverage": 0.1429
+    },
+    {
+     "qid": "B0126",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0127",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0128",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0129",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0130",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0131",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0132",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0133",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0134",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0135",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0136",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0137",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0138",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0139",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0140",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0141",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0142",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0143",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0144",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0145",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0146",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0147",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0148",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0149",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0150",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0151",
+     "n_claim": 7,
+     "n_supported": 3,
+     "coverage": 0.4286
+    },
+    {
+     "qid": "B0152",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0153",
+     "n_claim": 18,
+     "n_supported": 4,
+     "coverage": 0.2222
+    },
+    {
+     "qid": "B0154",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0155",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0156",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0157",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0158",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0159",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0160",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0161",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0162",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0163",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0164",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0165",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "B0166",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0167",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0168",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0169",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0170",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0171",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0172",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0173",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0174",
+     "n_claim": 6,
+     "n_supported": 2,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0175",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0176",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0177",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0178",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0179",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0180",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0181",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0182",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0183",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0184",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0185",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0186",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0187",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0188",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0189",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0190",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0191",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0192",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0193",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0194",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0195",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0196",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0197",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0198",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0199",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0200",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0201",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0202",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0203",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0204",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0205",
+     "n_claim": 8,
+     "n_supported": 8,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0206",
+     "n_claim": 7,
+     "n_supported": 3,
+     "coverage": 0.4286
+    },
+    {
+     "qid": "B0207",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0208",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0209",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0210",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0211",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0212",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0213",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0214",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0215",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0216",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0217",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0218",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0219",
+     "n_claim": 5,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0220",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0221",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0222",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0223",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0224",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0225",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0226",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0227",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0228",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0229",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0230",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0231",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0232",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0233",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0234",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0235",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0236",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0237",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0238",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0239",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0240",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0241",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0242",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0243",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0244",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0245",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0246",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0247",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0248",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0249",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0250",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0251",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0252",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0253",
+     "n_claim": 4,
+     "n_supported": 1,
+     "coverage": 0.25
+    },
+    {
+     "qid": "B0254",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0255",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0256",
+     "n_claim": 10,
+     "n_supported": 1,
+     "coverage": 0.1
+    },
+    {
+     "qid": "B0257",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0258",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0259",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0260",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0261",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0262",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0263",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0264",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0265",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0266",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0267",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0268",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0269",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0270",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0271",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0272",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0273",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0274",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0275",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0276",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0277",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0278",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0279",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0280",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0281",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0282",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0283",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0284",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0285",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0286",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0287",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0288",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0289",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0290",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0291",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0292",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0293",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0294",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0295",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0296",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0297",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0298",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0299",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E01",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E02",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E03",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E04",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E05",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E06",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E08",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E09",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E10",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E11",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E12",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E13",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "E14",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E15",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E16",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E17",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E18",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E19",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E20",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "T001",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T002",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T003",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T004",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T005",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T006",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "T007",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T008",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T009",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "T010",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T011",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T012",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T013",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T014",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T015",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T016",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T017",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T018",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T019",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T020",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T021",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T022",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T023",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T024",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T025",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T026",
+     "n_claim": 5,
+     "n_supported": 3,
+     "coverage": 0.6
+    },
+    {
+     "qid": "T027",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T028",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T029",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T030",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T031",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T032",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T033",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T034",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T035",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T036",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T037",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T038",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T039",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T040",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    }
+   ]
+  },
+  {
+   "thresh": 0.3,
+   "n_answers": 358,
+   "n_claim": 707,
+   "n_supported": 435,
+   "coverage": 0.6153,
+   "mean_coverage_per_answer": 0.5895,
+   "unsupported_examples": [
+    {
+     "qid": "B0000",
+     "sent": "小便黄赤的主要病因包括：气分热炽、湿热蕴结、瘀血阻络、肝胆湿热、脾虚湿困、阴虚火旺。"
+    },
+    {
+     "qid": "B0001",
+     "sent": "胃喘与胃虚喘主要的区别在于病机：胃喘属实证，以痰浊、宿食、气滞、瘀血、湿热等实邪内伏于胃脘，肺失宣降为特征；"
+    },
+    {
+     "qid": "B0001",
+     "sent": "胃虚喘属虚证，以肺气虚、脾阳虚、肾阳虚等虚证为特点。"
+    },
+    {
+     "qid": "B0003",
+     "sent": "用法用量：「知母」3钱，「黄芩」3钱，「大黄」4分。"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「知母」苦寒降泄，清泻肺胃实热，与麻黄相须为用；"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「黄芩」苦寒，清热燥湿，助知母泻肺胃实热；"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「大黄」苦寒，攻逐瘀热，荡涤肠胃蓄热，共为臣药。"
+    },
+    {
+     "qid": "B0004",
+     "sent": "因为皮肤病往往涉及内外两方面因素，外感六淫（风、寒、暑、湿、燥、火）直接侵犯人体，导致气血凝滞、营卫失调，出现红肿热痛等症状；"
+    },
+    {
+     "qid": "B0004",
+     "sent": "同时，情绪波动、饮食不当、劳逸失度等因素也会损伤正气，使病情迁延难愈。"
+    },
+    {
+     "qid": "B0004",
+     "sent": "因此，治疗时应内外同治，标本兼护，才能取得良好的疗效。"
+    },
+    {
+     "qid": "B0005",
+     "sent": "舟楫之剂主要功效：活血祛瘀、行气宽胸、软坚散结。"
+    },
+    {
+     "qid": "B0005",
+     "sent": "常用于治疗：瘀血经闭、跌扑损伤、胸痹心痛、痞满胀痛、痰饮喘咳、瘿瘤瘰疬等症。"
+    }
+   ],
+   "per_answer": [
+    {
+     "qid": "B0000",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0001",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0002",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0003",
+     "n_claim": 6,
+     "n_supported": 2,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0004",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0005",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0006",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0007",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0008",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0009",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0010",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0011",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0012",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0013",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0014",
+     "n_claim": 6,
+     "n_supported": 4,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0015",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0016",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0017",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0018",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0019",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0020",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0021",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0022",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0023",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0024",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0025",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0026",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0027",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0028",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0029",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0030",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0031",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0032",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0033",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0034",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0035",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0036",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0037",
+     "n_claim": 8,
+     "n_supported": 3,
+     "coverage": 0.375
+    },
+    {
+     "qid": "B0038",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0039",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0040",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0041",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0042",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0043",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0044",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0045",
+     "n_claim": 10,
+     "n_supported": 4,
+     "coverage": 0.4
+    },
+    {
+     "qid": "B0046",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0047",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0048",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0049",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0050",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0051",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0052",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0053",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0054",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0055",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0056",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0057",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0058",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0059",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0060",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0061",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0062",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0063",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0064",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0065",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0066",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0067",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0068",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0069",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0070",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0071",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0072",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0073",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0074",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0075",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0076",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0077",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0078",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0079",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0080",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0081",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0082",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0083",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0084",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0085",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0086",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0087",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0088",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0089",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0090",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0091",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0092",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0093",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0094",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0095",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0096",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0097",
+     "n_claim": 5,
+     "n_supported": 2,
+     "coverage": 0.4
+    },
+    {
+     "qid": "B0098",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0099",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0100",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0101",
+     "n_claim": 12,
+     "n_supported": 8,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0102",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0103",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0104",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0105",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0106",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0108",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0109",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0110",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0111",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0112",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0113",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0114",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0115",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "B0116",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0117",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0118",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0119",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0120",
+     "n_claim": 5,
+     "n_supported": 2,
+     "coverage": 0.4
+    },
+    {
+     "qid": "B0121",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0122",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0123",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0124",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0125",
+     "n_claim": 7,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0126",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0127",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0128",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0129",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0130",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0131",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0132",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0133",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0134",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0135",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0136",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0137",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0138",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0139",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0140",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0141",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0142",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0143",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0144",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0145",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0146",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0147",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0148",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0149",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0150",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0151",
+     "n_claim": 7,
+     "n_supported": 2,
+     "coverage": 0.2857
+    },
+    {
+     "qid": "B0152",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0153",
+     "n_claim": 18,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0154",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0155",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0156",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0157",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0158",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0159",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0160",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0161",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0162",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0163",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0164",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0165",
+     "n_claim": 5,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0166",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0167",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0168",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0169",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0170",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0171",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0172",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0173",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0174",
+     "n_claim": 6,
+     "n_supported": 2,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0175",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0176",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0177",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0178",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0179",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0180",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0181",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0182",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0183",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0184",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0185",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0186",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0187",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0188",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0189",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0190",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0191",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0192",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0193",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0194",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0195",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0196",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0197",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0198",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0199",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0200",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0201",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0202",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0203",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0204",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0205",
+     "n_claim": 8,
+     "n_supported": 8,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0206",
+     "n_claim": 7,
+     "n_supported": 2,
+     "coverage": 0.2857
+    },
+    {
+     "qid": "B0207",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0208",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0209",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0210",
+     "n_claim": 4,
+     "n_supported": 2,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0211",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0212",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0213",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0214",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0215",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0216",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0217",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0218",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0219",
+     "n_claim": 5,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0220",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0221",
+     "n_claim": 6,
+     "n_supported": 5,
+     "coverage": 0.8333
+    },
+    {
+     "qid": "B0222",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0223",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0224",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0225",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0226",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0227",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0228",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0229",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0230",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0231",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0232",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0233",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0234",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0235",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0236",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0237",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0238",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0239",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0240",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0241",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0242",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0243",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0244",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0245",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0246",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0247",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0248",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0249",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0250",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0251",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0252",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0253",
+     "n_claim": 4,
+     "n_supported": 1,
+     "coverage": 0.25
+    },
+    {
+     "qid": "B0254",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0255",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0256",
+     "n_claim": 10,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0257",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0258",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0259",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0260",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0261",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0262",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0263",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0264",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0265",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0266",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0267",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0268",
+     "n_claim": 6,
+     "n_supported": 5,
+     "coverage": 0.8333
+    },
+    {
+     "qid": "B0269",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0270",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0271",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0272",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0273",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0274",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0275",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0276",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0277",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0278",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0279",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0280",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0281",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0282",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0283",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0284",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0285",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0286",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0287",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0288",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0289",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0290",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0291",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0292",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0293",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0294",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0295",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0296",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0297",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0298",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0299",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E01",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E02",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E03",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E04",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E05",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E06",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E08",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "E09",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E10",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "E11",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E12",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E13",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "E14",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E15",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E16",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E17",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E18",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E19",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E20",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "T001",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T002",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T003",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T004",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T005",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T006",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "T007",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T008",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T009",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "T010",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T011",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T012",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T013",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T014",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T015",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T016",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T017",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T018",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T019",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T020",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T021",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T022",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T023",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T024",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T025",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T026",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "T027",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T028",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T029",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T030",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T031",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T032",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T033",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T034",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T035",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T036",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T037",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T038",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T039",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T040",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    }
+   ]
+  },
+  {
+   "thresh": 0.4,
+   "n_answers": 358,
+   "n_claim": 707,
+   "n_supported": 377,
+   "coverage": 0.5332,
+   "mean_coverage_per_answer": 0.5069,
+   "unsupported_examples": [
+    {
+     "qid": "B0000",
+     "sent": "小便黄赤的主要病因包括：气分热炽、湿热蕴结、瘀血阻络、肝胆湿热、脾虚湿困、阴虚火旺。"
+    },
+    {
+     "qid": "B0001",
+     "sent": "胃喘与胃虚喘主要的区别在于病机：胃喘属实证，以痰浊、宿食、气滞、瘀血、湿热等实邪内伏于胃脘，肺失宣降为特征；"
+    },
+    {
+     "qid": "B0001",
+     "sent": "胃虚喘属虚证，以肺气虚、脾阳虚、肾阳虚等虚证为特点。"
+    },
+    {
+     "qid": "B0002",
+     "sent": "根据资料，该患者表现为心悸而痛且喜按，伴有自汗、脉微缓、苔白滑，符合「心阳不振证」的辨证要点，主要病机为心阳虚衰，虚寒内生，应辨证为心阳不振证。"
+    },
+    {
+     "qid": "B0003",
+     "sent": "用法用量：「知母」3钱，「黄芩」3钱，「大黄」4分。"
+    },
+    {
+     "qid": "B0003",
+     "sent": "配伍意义：麻黄发汗解表，宣肺平喘，为君药。"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「知母」苦寒降泄，清泻肺胃实热，与麻黄相须为用；"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「黄芩」苦寒，清热燥湿，助知母泻肺胃实热；"
+    },
+    {
+     "qid": "B0003",
+     "sent": "「大黄」苦寒，攻逐瘀热，荡涤肠胃蓄热，共为臣药。"
+    },
+    {
+     "qid": "B0004",
+     "sent": "因为皮肤病往往涉及内外两方面因素，外感六淫（风、寒、暑、湿、燥、火）直接侵犯人体，导致气血凝滞、营卫失调，出现红肿热痛等症状；"
+    },
+    {
+     "qid": "B0004",
+     "sent": "同时，情绪波动、饮食不当、劳逸失度等因素也会损伤正气，使病情迁延难愈。"
+    },
+    {
+     "qid": "B0004",
+     "sent": "因此，治疗时应内外同治，标本兼护，才能取得良好的疗效。"
+    }
+   ],
+   "per_answer": [
+    {
+     "qid": "B0000",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0001",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0002",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0003",
+     "n_claim": 6,
+     "n_supported": 1,
+     "coverage": 0.1667
+    },
+    {
+     "qid": "B0004",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0005",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0006",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0007",
+     "n_claim": 4,
+     "n_supported": 2,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0008",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0009",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0010",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0011",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0012",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0013",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0014",
+     "n_claim": 6,
+     "n_supported": 4,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "B0015",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0016",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0017",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0018",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0019",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0020",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0021",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0022",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0023",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0024",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0025",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0026",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0027",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0028",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0029",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0030",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0031",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0032",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0033",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0034",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0035",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0036",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0037",
+     "n_claim": 8,
+     "n_supported": 1,
+     "coverage": 0.125
+    },
+    {
+     "qid": "B0038",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0039",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0040",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0041",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0042",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0043",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0044",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0045",
+     "n_claim": 10,
+     "n_supported": 2,
+     "coverage": 0.2
+    },
+    {
+     "qid": "B0046",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0047",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0048",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0049",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0050",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0051",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0052",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0053",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0054",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0055",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0056",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0057",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0058",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0059",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0060",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0061",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0062",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0063",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0064",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0065",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0066",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0067",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0068",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0069",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0070",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0071",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0072",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0073",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0074",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0075",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0076",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0077",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0078",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0079",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0080",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0081",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0082",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0083",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0084",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0085",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0086",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0087",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0088",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0089",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0090",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0091",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0092",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0093",
+     "n_claim": 4,
+     "n_supported": 2,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0094",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0095",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0096",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0097",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "B0098",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0099",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0100",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0101",
+     "n_claim": 12,
+     "n_supported": 7,
+     "coverage": 0.5833
+    },
+    {
+     "qid": "B0102",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0103",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0104",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0105",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0106",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0108",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0109",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0110",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0111",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0112",
+     "n_claim": 4,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0113",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0114",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0115",
+     "n_claim": 5,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0116",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0117",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0118",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0119",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0120",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "B0121",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0122",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0123",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0124",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0125",
+     "n_claim": 7,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0126",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0127",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0128",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0129",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0130",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0131",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0132",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0133",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0134",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0135",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0136",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0137",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0138",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0139",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0140",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0141",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0142",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0143",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0144",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0145",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0146",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0147",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0148",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0149",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0150",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0151",
+     "n_claim": 7,
+     "n_supported": 2,
+     "coverage": 0.2857
+    },
+    {
+     "qid": "B0152",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0153",
+     "n_claim": 18,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0154",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0155",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0156",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0157",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0158",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0159",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0160",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0161",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0162",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0163",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0164",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0165",
+     "n_claim": 5,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0166",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0167",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0168",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0169",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0170",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0171",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0172",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0173",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0174",
+     "n_claim": 6,
+     "n_supported": 1,
+     "coverage": 0.1667
+    },
+    {
+     "qid": "B0175",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0176",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0177",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0178",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0179",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0180",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0181",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0182",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0183",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0184",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0185",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0186",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0187",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0188",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0189",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0190",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0191",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0192",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0193",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0194",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0195",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0196",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0197",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0198",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "B0199",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0200",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0201",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0202",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "B0203",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0204",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0205",
+     "n_claim": 8,
+     "n_supported": 8,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0206",
+     "n_claim": 7,
+     "n_supported": 2,
+     "coverage": 0.2857
+    },
+    {
+     "qid": "B0207",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0208",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0209",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0210",
+     "n_claim": 4,
+     "n_supported": 1,
+     "coverage": 0.25
+    },
+    {
+     "qid": "B0211",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0212",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0213",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0214",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0215",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0216",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0217",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0218",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0219",
+     "n_claim": 5,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0220",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0221",
+     "n_claim": 6,
+     "n_supported": 5,
+     "coverage": 0.8333
+    },
+    {
+     "qid": "B0222",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0223",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0224",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0225",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0226",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0227",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0228",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0229",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0230",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0231",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0232",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0233",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0234",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0235",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0236",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0237",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0238",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0239",
+     "n_claim": 6,
+     "n_supported": 6,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0240",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0241",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0242",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0243",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0244",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0245",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0246",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0247",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0248",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0249",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0250",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0251",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0252",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0253",
+     "n_claim": 4,
+     "n_supported": 1,
+     "coverage": 0.25
+    },
+    {
+     "qid": "B0254",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0255",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0256",
+     "n_claim": 10,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0257",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0258",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0259",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0260",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0261",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "B0262",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0263",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0264",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0265",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0266",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0267",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0268",
+     "n_claim": 6,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0269",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0270",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0271",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0272",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0273",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0274",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0275",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0276",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0277",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0278",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0279",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0280",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0281",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0282",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0283",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0284",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0285",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0286",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0287",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0288",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0289",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0290",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0291",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0292",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0293",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0294",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "B0295",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0296",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "B0297",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0298",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "B0299",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E01",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E02",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E03",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E04",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E05",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "E06",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E08",
+     "n_claim": 4,
+     "n_supported": 2,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E09",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E10",
+     "n_claim": 5,
+     "n_supported": 3,
+     "coverage": 0.6
+    },
+    {
+     "qid": "E11",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E12",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E13",
+     "n_claim": 4,
+     "n_supported": 3,
+     "coverage": 0.75
+    },
+    {
+     "qid": "E14",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E15",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E16",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "E17",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E18",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "E19",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "E20",
+     "n_claim": 3,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T001",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T002",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T003",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T004",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T005",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T006",
+     "n_claim": 3,
+     "n_supported": 1,
+     "coverage": 0.3333
+    },
+    {
+     "qid": "T007",
+     "n_claim": 2,
+     "n_supported": 2,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T008",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T009",
+     "n_claim": 3,
+     "n_supported": 2,
+     "coverage": 0.6667
+    },
+    {
+     "qid": "T010",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T011",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T012",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T013",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T014",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T015",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T016",
+     "n_claim": 5,
+     "n_supported": 5,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T017",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T018",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T019",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T020",
+     "n_claim": 1,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T021",
+     "n_claim": 2,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T022",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T023",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T024",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T025",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T026",
+     "n_claim": 5,
+     "n_supported": 1,
+     "coverage": 0.2
+    },
+    {
+     "qid": "T027",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T028",
+     "n_claim": 5,
+     "n_supported": 4,
+     "coverage": 0.8
+    },
+    {
+     "qid": "T029",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T030",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T031",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T032",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T033",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T034",
+     "n_claim": 5,
+     "n_supported": 3,
+     "coverage": 0.6
+    },
+    {
+     "qid": "T035",
+     "n_claim": 3,
+     "n_supported": 3,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T036",
+     "n_claim": 4,
+     "n_supported": 4,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T037",
+     "n_claim": 0,
+     "n_supported": 0,
+     "coverage": 0.0
+    },
+    {
+     "qid": "T038",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    },
+    {
+     "qid": "T039",
+     "n_claim": 1,
+     "n_supported": 1,
+     "coverage": 1.0
+    },
+    {
+     "qid": "T040",
+     "n_claim": 2,
+     "n_supported": 1,
+     "coverage": 0.5
+    }
+   ]
+  }
+ ],
+ "contra_eval": {
+  "n": 20,
+  "n_ok": 20,
+  "acc": 1.0,
+  "detail": [
+   {
+    "question": "甘草与甘遂同用会有什么后果？",
+    "expect": [
+     "F18-2"
+    ],
+    "got": [
+     "F18-2"
+    ],
+    "ok": true
+   },
+   {
+    "question": "海藻和甘草可以一起入方吗？",
+    "expect": [
+     "F18-2"
+    ],
+    "got": [
+     "F18-2"
+    ],
+    "ok": true
+   },
+   {
+    "question": "半夏和川乌同方使用需要注意什么？",
+    "expect": [
+     "F18-1"
+    ],
+    "got": [
+     "F18-1"
+    ],
+    "ok": true
+   },
+   {
+    "question": "附子配贝母是否属于配伍禁忌？",
+    "expect": [
+     "F18-1"
+    ],
+    "got": [
+     "F18-1"
+    ],
+    "ok": true
+   },
+   {
+    "question": "瓜蒌与草乌同用有问题吗？",
+    "expect": [
+     "F18-1"
+    ],
+    "got": [
+     "F18-1"
+    ],
+    "ok": true
+   },
+   {
+    "question": "白及和附子能一起用吗？",
+    "expect": [
+     "F18-1"
+    ],
+    "got": [
+     "F18-1"
+    ],
+    "ok": true
+   },
+   {
+    "question": "藜芦和人参可以同方吗？",
+    "expect": [
+     "F18-3"
+    ],
+    "got": [
+     "F18-3"
+    ],
+    "ok": true
+   },
+   {
+    "question": "丹参和藜芦同用是否禁忌？",
+    "expect": [
+     "F18-3"
+    ],
+    "got": [
+     "F18-3"
+    ],
+    "ok": true
+   },
+   {
+    "question": "细辛与藜芦同方有何风险？",
+    "expect": [
+     "F18-3"
+    ],
+    "got": [
+     "F18-3"
+    ],
+    "ok": true
+   },
+   {
+    "question": "赤芍配藜芦属于哪类禁忌？",
+    "expect": [
+     "F18-3"
+    ],
+    "got": [
+     "F18-3"
+    ],
+    "ok": true
+   },
+   {
+    "question": "硫黄和朴硝同用可以吗？",
+    "expect": [
+     "S19-1"
+    ],
+    "got": [
+     "S19-1"
+    ],
+    "ok": true
+   },
+   {
+    "question": "水银与砒霜同用有何风险？",
+    "expect": [
+     "S19-2"
+    ],
+    "got": [
+     "S19-2"
+    ],
+    "ok": true
+   },
+   {
+    "question": "狼毒和密陀僧能配伍吗？",
+    "expect": [
+     "S19-3"
+    ],
+    "got": [
+     "S19-3"
+    ],
+    "ok": true
+   },
+   {
+    "question": "巴豆与牵牛子同用是否可行？",
+    "expect": [
+     "S19-4"
+    ],
+    "got": [
+     "S19-4"
+    ],
+    "ok": true
+   },
+   {
+    "question": "丁香配郁金属于什么配伍关系？",
+    "expect": [
+     "S19-5"
+    ],
+    "got": [
+     "S19-5"
+    ],
+    "ok": true
+   },
+   {
+    "question": "川乌与犀角同用是否相畏？",
+    "expect": [
+     "S19-6"
+    ],
+    "got": [
+     "S19-6"
+    ],
+    "ok": true
+   },
+   {
+    "question": "牙硝和三棱可以一起用吗？",
+    "expect": [
+     "S19-7"
+    ],
+    "got": [
+     "S19-7"
+    ],
+    "ok": true
+   },
+   {
+    "question": "官桂与赤石脂同方是否有问题？",
+    "expect": [
+     "S19-8"
+    ],
+    "got": [
+     "S19-8"
+    ],
+    "ok": true
+   },
+   {
+    "question": "人参和五灵脂同用属于十九畏吗？",
+    "expect": [
+     "S19-9"
+    ],
+    "got": [
+     "S19-9"
+    ],
+    "ok": true
+   },
+   {
+    "question": "甘遂、大戟、芫花与甘草同方叫什么禁忌？",
+    "expect": [
+     "F18-2"
+    ],
+    "got": [
+     "F18-2"
+    ],
+    "ok": true
+   }
+  ],
+  "hits_in_normal_set": [
+   {
+    "qid": "B0206",
+    "where": "answer",
+    "id": "F18-1",
+    "a": [
+     "附子"
+    ],
+    "b": [
+     "半夏"
+    ]
+   },
+   {
+    "qid": "B0263",
+    "where": "answer",
+    "id": "S19-9",
+    "a": [
+     "人参"
+    ],
+    "b": [
+     "五灵脂"
+    ]
+   },
+   {
+    "qid": "B0291",
+    "where": "answer",
+    "id": "F18-1",
+    "a": [
+     "川乌",
+     "生川乌"
+    ],
+    "b": [
+     "半夏"
+    ]
+   }
+  ]
+ },
+ "diff_eval": {
+  "n": 20,
+  "top1": 15,
+  "top3": 19,
+  "top1_acc": 0.75,
+  "top3_acc": 0.95,
+  "detail": [
+   {
+    "text": "咳嗽，痰白清稀，怕冷，没有发热，舌淡苔薄白，脉浮紧",
+    "gold": [
+     "风寒束肺证",
+     "风寒犯肺证",
+     "寒邪束表证"
+    ],
+    "got": [
+     "风寒束肺证",
+     "风寒犯肺证",
+     "表证",
+     "心肺气虚证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "外感邪毒证",
+     "毒犯肺肾证",
+     "气虚阳脱证"
+    ]
+   },
+   {
+    "text": "咳嗽，痰黄黏稠，嗓子疼，发热，舌尖红苔薄黄，脉浮数",
+    "gold": [
+     "风热犯肺证",
+     "风热犯喉证"
+    ],
+    "got": [
+     "风热犯肺证",
+     "卫分证",
+     "邪毒郁表证",
+     "风热犯喉证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "外感邪毒证",
+     "毒犯肺肾证",
+     "太阳中风证"
+    ]
+   },
+   {
+    "text": "胃脘冷痛，得温则减，呕吐清水，舌淡苔白，脉沉迟",
+    "gold": [
+     "寒犯肠胃证",
+     "寒犯肝胃证"
+    ],
+    "got": [
+     "寒犯肠胃证",
+     "实证",
+     "气机壅滞证",
+     "肝胃不和证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "毒物内侵证",
+     "毒聚肝胆证"
+    ]
+   },
+   {
+    "text": "胃脘胀痛，连及胸胁，嗳气频繁，舌苔薄白，脉弦",
+    "gold": [
+     "肝气犯胃证",
+     "肝胃不和证",
+     "肝郁气滞证"
+    ],
+    "got": [
+     "肝胃不和证",
+     "胃气虚证",
+     "肝郁气滞证",
+     "肝气犯胃证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "毒蕴脾胃证",
+     "毒聚肝胆证"
+    ]
+   },
+   {
+    "text": "睡不着，心慌，健忘，脸色发白，舌淡，脉细弱",
+    "gold": [
+     "心血虚证",
+     "心脾两虚证",
+     "血虚证"
+    ],
+    "got": [
+     "心血虚证",
+     "血虚证",
+     "瘀阻脑络证",
+     "心阴虚证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "血脱证",
+     "阳气暴脱证",
+     "心阳虚脱证"
+    ]
+   },
+   {
+    "text": "心烦睡不着，口舌生疮，腰膝酸软，舌红无苔，脉细数",
+    "gold": [
+     "心肾不交证"
+    ],
+    "got": [
+     "心肾不交证",
+     "心阴虚证",
+     "小肠实热证",
+     "肝阳上亢证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "心疳证",
+     "毒侵气血证",
+     "毒陷心脑证"
+    ]
+   },
+   {
+    "text": "头晕胀痛，面红目赤，急躁易怒，舌红苔黄，脉弦数",
+    "gold": [
+     "肝阳上亢证",
+     "肝阳化风证"
+    ],
+    "got": [
+     "肝阳上亢证",
+     "胆腑郁热证",
+     "肝火犯肺证",
+     "阴虚郁滞证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "毒物内侵证",
+     "毒入血脉证",
+     "毒聚肝胆证"
+    ]
+   },
+   {
+    "text": "咽喉肿痛，吞咽困难，高热口渴，舌红苔黄厚，脉洪大而数",
+    "gold": [
+     "肺胃热盛犯喉证",
+     "风热犯喉证"
+    ],
+    "got": [
+     "肺胃热盛犯喉证",
+     "小肠实热证",
+     "阳明燥热证",
+     "肺热炽盛证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "热毒闭肺证",
+     "赤游丹邪毒入营证"
+    ]
+   },
+   {
+    "text": "恶寒重，发热轻，无汗，头身疼痛，鼻塞流清涕，苔薄白，脉浮紧",
+    "gold": [
+     "风寒束表证",
+     "寒邪束表证",
+     "表寒证"
+    ],
+    "got": [
+     "寒淫证",
+     "风寒犯肺证",
+     "表寒证",
+     "表证"
+    ],
+    "top1": false,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "外感邪毒证",
+     "邪毒郁表证",
+     "太阳中风证"
+    ]
+   },
+   {
+    "text": "发热，微恶风寒，咳嗽，口微渴，舌尖红，苔薄白，脉浮数",
+    "gold": [
+     "卫分证",
+     "风热犯肺证"
+    ],
+    "got": [
+     "卫分证",
+     "风热犯肺证",
+     "邪毒郁表证",
+     "上焦病证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "外感邪毒证",
+     "风热疫毒证",
+     "毒犯肺肾证"
+    ]
+   },
+   {
+    "text": "皮肤瘙痒，起风团，此起彼伏，遇风加重，舌淡苔薄白，脉浮",
+    "gold": [
+     "风客肌肤证",
+     "瘾疹",
+     "风瘙痒"
+    ],
+    "got": [
+     "心血虚证",
+     "风客肌肤证"
+    ],
+    "top1": false,
+    "top3": true,
+    "sufficient": false,
+    "deferred": [
+     "湿热毒内蕴证"
+    ]
+   },
+   {
+    "text": "关节疼痛，游走不定，屈伸不利，舌淡苔薄白，脉浮弦",
+    "gold": [
+     "风历关节证"
+    ],
+    "got": [
+     "风历关节证",
+     "气滞证",
+     "气郁痰凝证",
+     "肝郁气滞证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "血证血瘀证"
+    ]
+   },
+   {
+    "text": "肢体麻木，口眼歪斜，语言不利，舌苔薄白，脉浮数",
+    "gold": [
+     "风袭经络证",
+     "邪阻经络证"
+    ],
+    "got": [
+     "邪阻经络证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": false,
+    "deferred": []
+   },
+   {
+    "text": "吐血，便血，皮下瘀斑，面色白，神疲乏力，舌淡，脉细弱",
+    "gold": [
+     "气不摄血证"
+    ],
+    "got": [
+     "气不摄血证",
+     "脾不统血证",
+     "心脾两虚证",
+     "心阳虚证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "血脱证",
+     "心阳暴脱证",
+     "亡阳证"
+    ]
+   },
+   {
+    "text": "大汗淋漓，汗出如珠，四肢厥冷，脉微欲绝",
+    "gold": [
+     "亡阳证",
+     "气脱证"
+    ],
+    "got": [
+     "亡阳证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "阳气虚脱证",
+     "阳气暴脱证",
+     "心阳暴脱证"
+    ]
+   },
+   {
+    "text": "午后潮热，颧红，口燥咽干，干咳少痰，舌红无苔，脉细数",
+    "gold": [
+     "肺阴虚证",
+     "阴虚动风证"
+    ],
+    "got": [
+     "真阴不足证",
+     "阴虚动风证",
+     "肺肾阴虚证",
+     "阴虚郁滞证"
+    ],
+    "top1": false,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "邪毒郁表证",
+     "毒犯肺肾证",
+     "毒邪耗伤气阴证"
+    ]
+   },
+   {
+    "text": "腹胀腹痛，嗳腐吞酸，不想吃饭，舌苔厚腻，脉滑",
+    "gold": [
+     "伤食证"
+    ],
+    "got": [
+     "食滞胃脘证",
+     "伤食证"
+    ],
+    "top1": false,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "毒物内侵证",
+     "毒蕴脾胃证"
+    ]
+   },
+   {
+    "text": "鼻塞，流黄涕，鼻内灼热，前额胀痛，舌红苔微黄，脉浮数",
+    "gold": [
+     "风热犯肺鼻息不利证",
+     "肺经郁热犯鼻证"
+    ],
+    "got": [
+     "风热犯肺鼻息不利证",
+     "外感惊风证",
+     "表证",
+     "上焦病证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "湿热毒蕴证"
+    ]
+   },
+   {
+    "text": "眼睛红肿疼痛，畏光流泪，舌红苔黄，脉弦数",
+    "gold": [
+     "风热火毒攻目证",
+     "水轮实热证",
+     "风轮湿热证",
+     "气轮湿热证",
+     "肉轮风热证"
+    ],
+    "got": [
+     "气滞证",
+     "冲任瘀湿凝结证",
+     "胆胰湿热证",
+     "肉轮风热证"
+    ],
+    "top1": false,
+    "top3": false,
+    "sufficient": false,
+    "deferred": [
+     "风热毒蕴证",
+     "血证血瘀证"
+    ]
+   },
+   {
+    "text": "耳鸣，听力减退，腰膝酸软，舌红少苔，脉细数",
+    "gold": [
+     "髓海不足伤耳证",
+     "肾精不足证"
+    ],
+    "got": [
+     "髓海不足伤耳证",
+     "肝肾阴虚证",
+     "肺肾阴虚证",
+     "心肾不交证"
+    ],
+    "top1": true,
+    "top3": true,
+    "sufficient": true,
+    "deferred": [
+     "风邪热毒犯耳证"
+    ]
+   }
+  ]
+ }
+}

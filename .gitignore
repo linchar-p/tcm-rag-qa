@@ -1,0 +1,63 @@
+# ===== 环境 / 缓存 =====
+venv/
+env/
+.hf_cache/
+.torch_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== 本地日志 / 临时文件 =====
+logs/
+*.log
+tt.json
+*.part
+*.tmp
+
+# ===== 大模型权重（不入库，README 给出下载方式） =====
+models/
+*.safetensors
+*.pt
+*.bin
+*.gguf
+
+# ===== 大体量数据集 / 索引（不入库，README 给出生成方式） =====
+data/*.jsonl
+data/_cache_*.jsonl
+outputs/index/
+outputs/history/
+outputs/corpus_clean/
+outputs/termalign/
+outputs/baseline_raw/
+outputs/qwen15-tcm-lora/
+outputs/qwen25-tcm-lora-merged/
+outputs/r3fast-merged/
+outputs/termalign-merged/
+outputs/retrain_r1/
+outputs/retrain_r2/
+outputs/retrain_r3/
+outputs/retrain_r3fast/
+outputs/pdf_read/
+outputs/ppt_papers/
+outputs/ppt_preview/
+outputs/exp_survey/
+outputs/exp_ab_week/
+outputs/matrix/
+outputs/retrieval_opt/
+outputs/eval/
+outputs/reason_layer/基线多轮_2026-12-13.jsonl
+
+# ===== 自动生成的大图 / 演示视频 =====
+*.png
+*.jpg
+*.pdf
+*.mp4
+outputs/*.xlsx
+
+# ===== 保留的证据与文档 =====
+!outputs/REPORT_PACKAGE/
+!outputs/REPORT_PACKAGE/*.md
+!outputs/reason_layer/*.json
+!outputs/reason_layer/*.md
+!outputs/eval_v2/results.json
