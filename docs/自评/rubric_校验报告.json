@@ -1,0 +1,20 @@
+{
+  "error_count": 0,
+  "issues": [
+    {
+      "code": "CONTENT_VALIDITY_NOT_DOCUMENTED",
+      "level": "warning",
+      "path": "$.provenance.content_validity_status"
+    },
+    {
+      "code": "INTER_RATER_RELIABILITY_NOT_DOCUMENTED",
+      "level": "warning",
+      "path": "$.rater_protocol.inter_rater_reliability_status"
+    }
+  ],
+  "report_type": "rubric_schema_validation",
+  "rubric_id": "RUBRIC-TCM-RAG-2026",
+  "schema_version": "2.0",
+  "status": "valid",
+  "warning_count": 2
+}

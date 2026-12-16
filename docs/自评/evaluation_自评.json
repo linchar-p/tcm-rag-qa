@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.0",
+  "evaluation_id": "EVAL-TCM-RAG-2026-12-16",
+  "rubric_id": "RUBRIC-TCM-RAG-2026",
+  "work_id": "WORK-TCM-RAG-2026-12-16",
+  "data_classification": "deidentified_low_stakes",
+  "purpose": "developmental_review_of_scholarly_work",
+  "ratings": [
+    {
+      "criterion_id": "question_scope",
+      "status": "rated",
+      "score": 3,
+      "uncertainty": 1,
+      "evidence_ids": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "rationale_ref": "LOCAL:docs/自评/自评说明.md#question_scope"
+    },
+    {
+      "criterion_id": "literature_contribution",
+      "status": "rated",
+      "score": 2,
+      "uncertainty": 2,
+      "evidence_ids": [
+        "E04",
+        "E05"
+      ],
+      "rationale_ref": "LOCAL:docs/自评/自评说明.md#literature_contribution"
+    },
+    {
+      "criterion_id": "method_design",
+      "status": "rated",
+      "score": 3,
+      "uncertainty": 1,
+      "evidence_ids": [
+        "E06",
+        "E07",
+        "E08"
+      ],
+      "rationale_ref": "LOCAL:docs/自评/自评说明.md#method_design"
+    },
+    {
+      "criterion_id": "analysis_claims",
+      "status": "rated",
+      "score": 2,
+      "uncertainty": 2,
+      "evidence_ids": [
+        "E09",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "rationale_ref": "LOCAL:docs/自评/自评说明.md#analysis_claims"
+    },
+    {
+      "criterion_id": "transparency_integrity",
+      "status": "rated",
+      "score": 3,
+      "uncertainty": 1,
+      "evidence_ids": [
+        "E13",
+        "E14",
+        "E15"
+      ],
+      "rationale_ref": "LOCAL:docs/自评/自评说明.md#transparency_integrity"
+    }
+  ]
+}

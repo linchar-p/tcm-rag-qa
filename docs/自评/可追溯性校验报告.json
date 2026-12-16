@@ -1,0 +1,15 @@
+{
+  "error_count": 0,
+  "evaluation_id": "EVAL-TCM-RAG-2026-12-16",
+  "evidence_records": 15,
+  "issues": [],
+  "notice": "DESCRIPTIVE DEVELOPMENTAL ASSESSMENT ONLY — NOT A DECISION RECOMMENDATION — QUALIFIED HUMAN REVIEW REQUIRED",
+  "rated_criteria": 5,
+  "rated_criteria_with_resolved_evidence": 5,
+  "report_type": "evidence_traceability_check",
+  "schema_version": "2.0",
+  "source_content_copied_to_output": false,
+  "status": "pass",
+  "warning_count": 0,
+  "work_id": "WORK-TCM-RAG-2026-12-16"
+}

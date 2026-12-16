@@ -1,0 +1,173 @@
+{
+  "schema_version": "2.0",
+  "evaluation_id": "EVAL-TCM-RAG-2026-12-16",
+  "work_id": "WORK-TCM-RAG-2026-12-16",
+  "data_classification": "deidentified_low_stakes",
+  "evidence": [
+    {
+      "evidence_id": "E01",
+      "criterion_ids": [
+        "question_scope"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:docs/需求分析.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E01-需求与验收标准",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E02",
+      "criterion_ids": [
+        "question_scope"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:outputs/开题报告_数据核对表_2026-12-13.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E02-三问题数字口径",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E03",
+      "criterion_ids": [
+        "question_scope"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:outputs/开题报告_选题背景重写_2026-12-14_v3.docx",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E03-选题背景四段",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E04",
+      "criterion_ids": [
+        "literature_contribution"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:outputs/开题报告_选题背景重写_2026-12-14_v3.docx",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E04-19篇文献沿用",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E05",
+      "criterion_ids": [
+        "literature_contribution"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:outputs/开题报告_数据核对表_2026-12-13.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E05-数字与文献出处核对",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E06",
+      "criterion_ids": [
+        "method_design"
+      ],
+      "source_type": "code",
+      "locator_ref": "LOCAL:scripts/train_qlora.py",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E06-4bit NF4 r=16 训练实现",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E07",
+      "criterion_ids": [
+        "method_design"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:README.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E07-数据规模与训练/评测隔离",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E08",
+      "criterion_ids": [
+        "method_design"
+      ],
+      "source_type": "protocol",
+      "locator_ref": "LOCAL:docs/测试用例.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E08-20条分诊用例与缺陷记录",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E09",
+      "criterion_ids": [
+        "analysis_claims"
+      ],
+      "source_type": "dataset",
+      "locator_ref": "LOCAL:outputs/eval_v2/results.json",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E09-2x2对照结果",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E10",
+      "criterion_ids": [
+        "analysis_claims"
+      ],
+      "source_type": "dataset",
+      "locator_ref": "LOCAL:outputs/reason_layer/证据_推理依据层_2026-12-13.json",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E10-61.5%代理指标",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E11",
+      "criterion_ids": [
+        "analysis_claims"
+      ],
+      "source_type": "dataset",
+      "locator_ref": "LOCAL:outputs/reason_layer/证据_分诊层对照_2026-12-14.json",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E11-分诊前后对照",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E12",
+      "criterion_ids": [
+        "analysis_claims"
+      ],
+      "source_type": "table",
+      "locator_ref": "LOCAL:outputs/REPORT_PACKAGE/实验总表.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E12-实验汇总与显著性",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E13",
+      "criterion_ids": [
+        "transparency_integrity"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:docs/Git提交说明.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E13-提交与分支记录说明",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E14",
+      "criterion_ids": [
+        "transparency_integrity"
+      ],
+      "source_type": "dataset",
+      "locator_ref": "LOCAL:outputs/reason_layer/证据_分诊层对照_2026-12-14.json",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E14-逐题证据可核对",
+      "access_status": "available",
+      "verification_status": "verified"
+    },
+    {
+      "evidence_id": "E15",
+      "criterion_ids": [
+        "transparency_integrity"
+      ],
+      "source_type": "section",
+      "locator_ref": "LOCAL:docs/部署说明.md",
+      "claim_ref": "LOCAL:docs/自评/自评说明.md#E15-运行与部署步骤",
+      "access_status": "available",
+      "verification_status": "verified"
+    }
+  ]
+}

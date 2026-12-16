@@ -1,0 +1,12 @@
+{
+  "tcm_train_v2": {
+    "file_name": "tcm_train_v2.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output",
+      "system": "system"
+    }
+  }
+}
