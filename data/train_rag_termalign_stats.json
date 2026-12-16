@@ -1,0 +1,22 @@
+{
+  "pool": 4500,
+  "target": 1500,
+  "min_recall": 0.45,
+  "dropped_recall": 3199,
+  "recall_sum": 1589.69513863302,
+  "ans_terms_sum": 40373,
+  "aligned_terms_sum": 22604,
+  "out_chars_sum": 423753,
+  "ctx_chars_sum": 2366183,
+  "kept": 1301,
+  "avg_recall": 0.353,
+  "avg_ref_terms": 31.03,
+  "avg_aligned_terms": 17.37,
+  "avg_out_chars": 325.7,
+  "avg_ctx_chars": 1818.7,
+  "token_len_p50": 1793,
+  "token_len_p90": 2074,
+  "token_len_max": 2421,
+  "elapsed_sec": 56.6,
+  "out": "D:\\tcm-ft\\data\\train_rag_termalign.jsonl"
+}

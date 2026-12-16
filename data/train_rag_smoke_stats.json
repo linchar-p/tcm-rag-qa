@@ -1,0 +1,22 @@
+{
+  "pool": 900,
+  "target": 300,
+  "min_recall": 0.3,
+  "kept": 300,
+  "dropped_recall": 115,
+  "recall_sum": 315.37855913771966,
+  "ctx_chars_sum": 636695,
+  "ans_chars_sum": 114941,
+  "input_chars_sum": 653277,
+  "avg_recall": 0.35,
+  "avg_ctx_chars": 2122.3,
+  "avg_ans_chars": 383.1,
+  "avg_input_chars": 2177.6,
+  "token_len_mean": 1567.3,
+  "token_len_p50": 1574,
+  "token_len_p90": 2030,
+  "token_len_max": 2442,
+  "token_len_gt1024": 0.943,
+  "elapsed_sec": 9.1,
+  "out": "D:\\tcm-ft\\data\\train_rag_smoke.jsonl"
+}

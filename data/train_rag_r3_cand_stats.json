@@ -1,0 +1,22 @@
+{
+  "pool": 16209,
+  "target": 8000,
+  "min_recall": 0.5,
+  "kept": 8000,
+  "dropped_recall": 1654,
+  "recall_sum": 11216.474190437646,
+  "ctx_chars_sum": 25653736,
+  "ans_chars_sum": 2424490,
+  "input_chars_sum": 25997078,
+  "avg_recall": 0.692,
+  "avg_ctx_chars": 3206.7,
+  "avg_ans_chars": 303.1,
+  "avg_input_chars": 3249.6,
+  "token_len_mean": 2809.7,
+  "token_len_p50": 2880,
+  "token_len_p90": 3533,
+  "token_len_max": 4223,
+  "token_len_gt1024": 1.0,
+  "elapsed_sec": 63.5,
+  "out": "D:\\tcm-ft\\data\\train_rag_r3_cand.jsonl"
+}

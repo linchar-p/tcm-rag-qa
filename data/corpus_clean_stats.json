@@ -1,0 +1,38 @@
+{
+  "input_chunks_before": 68868,
+  "input_chunks_after_txt_rescue": 66566,
+  "rescued_user_txt_chunks": 2794,
+  "dropped": {
+    "narrative": 1210,
+    "low_term_density": 2261,
+    "repetition": 5096,
+    "colloquial": 3937,
+    "too_short": 1714,
+    "exact_dup": 3059,
+    "near_dup": 56
+  },
+  "kept_before_rechunk": 49233,
+  "final_chunks": 46541,
+  "final_chars": 12153022,
+  "by_source": {
+    "user_doc": 2909,
+    "user_pdf": 2559,
+    "zhongyi": 6804,
+    "shizhengpt": 32614,
+    "user_txt": 1655
+  },
+  "avg_rep4_before": 0.0464,
+  "avg_rep4_after": 0.0285,
+  "avg_term_density_before": 7.189,
+  "avg_term_density_after": 8.196,
+  "schema": [
+    "chunk_id",
+    "source",
+    "title",
+    "section",
+    "text",
+    "n_chars",
+    "term_density",
+    "rep4"
+  ]
+}

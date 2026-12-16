@@ -61,3 +61,15 @@ outputs/*.xlsx
 !outputs/reason_layer/*.json
 !outputs/reason_layer/*.md
 !outputs/eval_v2/results.json
+
+# ===== 自动生成的中间结果（保持工作区干净） =====
+outputs/answers_*.jsonl
+outputs/comparison.html
+outputs/comparison.md
+outputs/eval_v2/*.jsonl
+outputs/eval_v2/*.json
+!outputs/eval_v2/results.json
+outputs/termguide/
+outputs/web_demo*.html
+outputs/*.docx
+outputs/本轮成果汇报_2026-11-30/
