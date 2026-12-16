@@ -25,6 +25,8 @@ models/
 # ===== 大体量数据集 / 索引（不入库，README 给出生成方式） =====
 data/*.jsonl
 configs/llama_factory/tcm_train_v2.jsonl
+configs/llama_factory/smoke*.yaml
+outputs/lf_smoke*/
 data/_cache_*.jsonl
 outputs/index/
 outputs/history/

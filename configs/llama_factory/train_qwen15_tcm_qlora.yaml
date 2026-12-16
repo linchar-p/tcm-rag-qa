@@ -26,7 +26,7 @@ dataset_dir: D:/tcm-ft/configs/llama_factory
 template: qwen
 cutoff_len: 1024
 max_samples: 28194
-preprocessing_num_workers: 0
+preprocessing_num_workers: 1
 dataloader_num_workers: 0
 
 ### output
