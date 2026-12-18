@@ -16,7 +16,7 @@
 
 | 项目 | 数量 | 位置 |
 |---|---:|---|
-| 原始资料 | 766 份 / 2.61 GB | `D:/中医药资料`（工程外） |
+| 原始资料 | 766 份 / 2.61 GB | `中医药资料/`（工程内，不入库） |
 | 知识块 | 68,868 | `data/kb_chunks.jsonl` |
 | 指令训练语料 | 28,194 | `data/train_v2.jsonl` |
 | 领域术语 | 9,494 | `data/lexicon.json` |
@@ -31,18 +31,28 @@
 ## 3. 目录
 
 ```
-scripts/                训练、检索、评测、网页、证据生成脚本
+scripts/                训练、检索、评测、网页、证据生成脚本（一次性 PPT/开题脚本已归档）
 data/                   规则表、词表、评测集、知识块（jsonl 大文件不入库）
 models/                 基座与检索模型权重（不入库）
+outputs/exp50/          逐轮训练与 358 题全量评测证据（指标、逐题明细、显著性检验；ep003 适配器保留）
+outputs/exp50_clean/    方向 2 清洗语料重训的 120 题对照证据
 outputs/index/          向量索引（不入库）
-outputs/retrain_r2/     R2 LoRA 适配器（不入库）
-outputs/reason_layer/   推理依据层证据 json 与说明（入库）
+outputs/retrain_r2/     R2 LoRA 适配器（web_demo 当前加载，不入库）
+outputs/reason_layer/   推理依据层与分诊层证据 json 与说明（入库）
 outputs/REPORT_PACKAGE/ 实验总表与汇报摘要（入库）
 outputs/eval_v2/        评测结果汇总（仅 results.json 入库）
-docs/                   需求分析、测试用例、部署说明
+outputs/figs/           需求文档三张示意图（不入库，可由脚本重绘）
+docs/                   需求分析、测试用例、部署说明、Git 提交说明、指标口径、阶段台账等
+docs/交付文档/          开题报告、需求分析课题 Word/PDF 交付件
+docs/自评/              考核自评与证据清单
 reports/周报/            每周进展记录
+参考文献/                19 篇核心参考文献 PDF
+中医药资料/              原始资料 766 份（不入库）
+archive/                历史归档（旧权重、旧数据版本、旧实验、一次性脚本），不入库，见 archive/README.md
 requirements.txt        当前环境依赖快照
 ```
+
+归档说明：2026-12-18 把不再参与运行与评测的历史产物移入 `archive/`（21 GB），目录结构与原工程一致（`archive/outputs/weights/`、`experiments/`、`data/`、`scripts/`）。当前运行（`web_demo.py`）与最终口径（`exp50` + `docs/需求分析.md`）所需文件均保留在 `outputs/` 与 `data/` 原位，未受影响。
 
 ## 4. 环境与启动
 

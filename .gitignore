@@ -86,3 +86,11 @@ outputs/exp50_smoke/hf_trainer/
 outputs/_speedtest3/
 !outputs/exp50/*.log
 !outputs/exp50_clean/*.log
+
+# ===== 归档与原始资料（本地保留，不入库；仅保留归档索引）=====
+archive/*
+!archive/README.md
+中医药资料/
+
+# ===== 交付文档中的 PDF 预览入库 =====
+!docs/交付文档/*.pdf
