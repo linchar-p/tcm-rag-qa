@@ -183,6 +183,8 @@ def main():
     ds = Dataset.from_list(recs).map(
         tok_fn, remove_columns=[k for k in recs[0].keys()])
     coll = DataCollatorForLanguageModeling(tokenizer=tok, mlm=False)
+    # 显存：8GB 卡上 max_len=2048 必须开 gradient checkpointing，
+    # 否则训练第一步就卡死（实测 0/200 停滞 9 分钟）。
 
     for ep in range(1, a.epochs + 1):
         if ep in done:
@@ -196,7 +198,7 @@ def main():
             per_device_train_batch_size=1, gradient_accumulation_steps=a.grad_accum,
             learning_rate=a.lr, num_train_epochs=1, warmup_steps=2,
             logging_steps=50, save_strategy="no", bf16=True, fp16=False,
-            gradient_checkpointing=False, optim="adamw_torch", report_to="none",
+            gradient_checkpointing=True, optim="adamw_torch", report_to="none",
             save_total_limit=1, dataloader_num_workers=0,
         )
         trainer = Trainer(model=model, args=targs, train_dataset=ds, data_collator=coll)

@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
-"""阶段2：对 train_50.py 产出的每个 epoch adapter，评测四 arm（358题全量），记录最优轮次。
+"""阶段2：对 train_50.py 产出的每个 epoch adapter，评测四 arm，记录最优轮次。
 
 四arm：base(基座无RAG) / rag_only(基座+RAG) / ft_only(adapter无RAG) / ft_rag(adapter+RAG)。
 base 与 rag_only 不随训练变化，只测一次复用（除非 --reuse_static 0）。
 
 用法：
   python scripts/eval_50.py --out outputs/exp50_smoke2 --limit 12 --batch 4
-  python scripts/eval_50.py --out outputs/exp50 --limit 358 --batch 8 > outputs/exp50/eval.log 2>&1
+  python scripts/eval_50.py --out outputs/exp50 --limit 358 --batch 8 --tag _full358 > outputs/exp50/eval_full.log 2>&1
+  # 10轮趋势：只评 ep1/3/5/10，120题固定子集，输出带 _trend120 后缀，不污染全量口径
+  python scripts/eval_50.py --out outputs/exp50 --limit 120 --batch 4 --epoch_list 1,3,5,10 --tag _trend120 > outputs/exp50/eval_trend120.log 2>&1
 """
 import argparse, json, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -27,6 +29,10 @@ def parse():
     p.add_argument("--seed", type=int, default=20261110)
     p.add_argument("--reuse_static", type=int, default=1)
     p.add_argument("--epochs", type=int, default=0, help="0=自动检测全部adapter")
+    p.add_argument("--epoch_list", type=str, default="",
+                   help="逗号分隔的指定轮次，如 1,3,5,10；为空则按 --epochs 规则")
+    p.add_argument("--tag", type=str, default="",
+                   help="输出文件后缀，区分不同题量口径，如 _trend120 / _full358")
     return p.parse_args()
 
 
@@ -39,7 +45,13 @@ def main():
     a = parse()
     adir = os.path.join(a.out, "adapters")
     epochs = sorted(int(d[2:]) for d in os.listdir(adir) if d.startswith("ep") and d[2:].isdigit())
-    if a.epochs:
+    if a.epoch_list:
+        want = [int(x.strip()) for x in a.epoch_list.split(",") if x.strip()]
+        missing = [e for e in want if e not in epochs]
+        epochs = [e for e in want if e in epochs]
+        if missing:
+            print("警告：以下轮次尚无 adapter，本次跳过:", missing, flush=True)
+    elif a.epochs:
         epochs = [e for e in epochs if e <= a.epochs]
     print("待评测epoch:", epochs, flush=True)
 
@@ -96,7 +108,7 @@ def main():
         s["composite"] = round(composite(s), 4)
         return s
 
-    static_path = os.path.join(a.out, "static_arms.json")
+    static_path = os.path.join(a.out, "static_arms%s.json" % a.tag)
     if a.reuse_static and os.path.exists(static_path):
         static = json.load(open(static_path, encoding="utf-8"))
     else:
@@ -105,7 +117,7 @@ def main():
                   "rag_only": run_arm(base, "rag_only", True)}
         json.dump(static, open(static_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
-    metric_path = os.path.join(a.out, "epoch_metrics.jsonl")
+    metric_path = os.path.join(a.out, "epoch_metrics%s.jsonl" % a.tag)
     done = set()
     if os.path.exists(metric_path):
         for l in open(metric_path, encoding="utf-8"):
@@ -153,7 +165,7 @@ def main():
     json.dump({"best_epoch": best["epoch"], "best_score": best["ft_rag"]["composite"],
                "criterion": "ft_rag composite = cov*2 + rougeL/100 - trunc - halluc/10",
                "n_epochs": len(rows)},
-              open(os.path.join(a.out, "best_epoch.json"), "w", encoding="utf-8"),
+              open(os.path.join(a.out, "best_epoch%s.json" % a.tag), "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)
     print("最优轮次", best["epoch"], best["ft_rag"]["composite"], flush=True)
 
