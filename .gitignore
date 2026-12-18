@@ -76,3 +76,13 @@ outputs/termguide/
 outputs/web_demo*.html
 outputs/*.docx
 outputs/本轮成果汇报_2026-11-30/
+
+# ===== 50轮逐轮实验：适配器权重与临时测速不入库，指标/日志/逐题明细入库 =====
+outputs/exp50/adapters/
+outputs/exp50/hf_trainer/
+outputs/exp50_clean/adapters/
+outputs/exp50_clean/hf_trainer/
+outputs/exp50_smoke/hf_trainer/
+outputs/_speedtest3/
+!outputs/exp50/*.log
+!outputs/exp50_clean/*.log
