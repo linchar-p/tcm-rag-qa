@@ -26,9 +26,9 @@ MONO = "Consolas"
 
 # mermaid 代码块 → Word 插图（按出现顺序匹配；图片不存在时回退为代码块）
 MERMAID_FIGS = [
-    ("outputs/figs/fig_架构图.png", "图 1  系统总体架构"),
-    ("outputs/figs/fig_流程图.png", "图 2  业务流程图"),
-    ("outputs/figs/fig_用例图.png", "图 3  用户角色与用例图"),
+    ("outputs/figs/fig_架构图.png", "图 1  系统总体架构", 17.5),
+    ("outputs/figs/fig_流程图.png", "图 2  业务流程图", 17.5),
+    ("outputs/figs/fig_用例图.png", "图 3  用户角色与用例图", 12.0),
 ]
 
 
@@ -130,15 +130,65 @@ def is_sep_row(cells):
     return all(re.fullmatch(r":?-{2,}:?", c.replace(" ", "")) for c in cells) and bool(cells)
 
 
+def disp_width(s):
+    """估算显示宽度：中文按 2、其他按 1，去掉 Markdown 标记。"""
+    s = re.sub(r"\*\*|`", "", s)
+    return sum(2 if ord(ch) > 127 else 1 for ch in s)
+
+
+def compute_col_widths(header, rows, total_cm=16.2):
+    """按各列内容估算列宽：长文本列封顶（可按行折行），短列留 2 字符余量。"""
+    ncol = max(len(header), max((len(r) for r in rows), default=0))
+    raw = []
+    for j in range(ncol):
+        cells = [header[j]] + [r[j] if j < len(r) else "" for r in rows]
+        longest = max((disp_width(c) for c in cells), default=4)
+        raw.append(max(min(longest + 2, 24), 6))
+    total = sum(raw)
+    widths = [total_cm * w / total for w in raw]
+    min_w = 1.5
+    for _ in range(3):
+        short = [j for j, w in enumerate(widths) if w < min_w]
+        if not short:
+            break
+        deficit = sum(min_w - widths[j] for j in short)
+        for j in short:
+            widths[j] = min_w
+        others = [j for j in range(ncol) if widths[j] > min_w]
+        rem = sum(widths[j] for j in others) or 1.0
+        for j in others:
+            widths[j] -= deficit * widths[j] / rem
+    return widths
+
+
 def add_table(doc, header, rows, aligns):
     ncol = max(len(header), max((len(r) for r in rows), default=0))
     header = header + [""] * (ncol - len(header))
     t = doc.add_table(rows=1 + len(rows), cols=ncol)
     t.style = "Table Grid"
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
-    t.autofit = True
+    t.autofit = False
     cell_margins(t)
     repeat_header(t.rows[0])
+
+    widths = compute_col_widths(header, rows)
+    tblpr = t._tbl.tblPr
+    tblw = tblpr.find(qn("w:tblW"))
+    if tblw is None:
+        tblw = OxmlElement("w:tblW")
+        tblpr.append(tblw)
+    tblw.set(qn("w:type"), "dxa")
+    tblw.set(qn("w:w"), str(int(sum(widths) * 567)))
+    for j, w in enumerate(widths):
+        t.columns[j].width = Cm(w)
+        for cell in t.columns[j].cells:
+            cell.width = Cm(w)
+
+    for row in t.rows:
+        trpr = row._tr.get_or_add_trPr()
+        cs = OxmlElement("w:cantSplit")
+        cs.set(qn("w:val"), "true")
+        trpr.append(cs)
 
     for j in range(ncol):
         c = t.rows[0].cells[j]
@@ -148,6 +198,7 @@ def add_table(doc, header, rows, aligns):
         p.paragraph_format.space_before = Pt(0)
         p.paragraph_format.space_after = Pt(0)
         p.paragraph_format.line_spacing = 1.15
+        p.paragraph_format.keep_with_next = True
         if header[j]:
             add_inline(p, header[j], size=10.5, bold=True)
 
@@ -271,12 +322,12 @@ def convert(md_path, out_path):
                 i += 1
             i += 1  # 跳过结尾 ```
             if lang == "mermaid" and mermaid_idx < len(MERMAID_FIGS):
-                img, cap = MERMAID_FIGS[mermaid_idx]
+                img, cap, mh = MERMAID_FIGS[mermaid_idx]
                 mermaid_idx += 1
                 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
                 img_abs = img if os.path.isabs(img) else os.path.join(root, img)
                 if os.path.exists(img_abs):
-                    add_figure(doc, img_abs, cap)
+                    add_figure(doc, img_abs, cap, max_h_cm=mh)
                     continue
             add_code_block(doc, buf)
             continue
@@ -325,7 +376,7 @@ def convert(md_path, out_path):
                 p.paragraph_format.space_after = Pt(6)
                 p.paragraph_format.keep_with_next = True
                 r = p.add_run(title)
-                set_run_font(r, cn=CN_HEAD, en=CN_HEAD, size=16, bold=True)
+                set_run_font(r, cn=CN_HEAD, en=CN_HEAD, size=16, bold=True, color=(0x15, 0x2C, 0x4A))
                 bottom_border(p)
             else:
                 p = doc.add_paragraph(style="Heading 2" if level == 3 else "Heading 3")
@@ -333,7 +384,8 @@ def convert(md_path, out_path):
                 p.paragraph_format.space_after = Pt(4)
                 p.paragraph_format.keep_with_next = True
                 r = p.add_run(title)
-                set_run_font(r, cn=CN_HEAD, en=CN_HEAD, size=13.5 if level == 3 else 12, bold=True)
+                set_run_font(r, cn=CN_HEAD, en=CN_HEAD, size=13.5 if level == 3 else 12, bold=True,
+                             color=(0x1F, 0x3A, 0x5F))
             i += 1
             continue
 
