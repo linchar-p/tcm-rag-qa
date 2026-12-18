@@ -84,7 +84,7 @@ venv\Scripts\python.exe scripts\web_demo.py
 
 ## 6. 仓库与提交记录
 
-- 本地仓库：`D:/tcm-ft`；远端链接：待建（建好后填到 `docs/Git提交说明.md` 与本处）。
+- 本地仓库：`D:/tcm-ft`；远端仓库：https://github.com/linchar-p/tcm-rag-qa （公开）。
 - 提交记录含 1 次分支合并，提交者均为本人；分支 `main` / `feature/triage-layer`；总数以 `git rev-list --count HEAD` 为准。
 - 提交时间线、分支/合并拓扑、逐条内容、个人贡献与不入库说明见 `docs/Git提交说明.md`。
 - 复试现命令：`git log --graph --oneline --all`、`git shortlog -sn --all`。

@@ -12,7 +12,8 @@
 | 分支 | `main`（主干）、`feature/triage-layer`（分诊层与文档补齐） |
 | 提交总数 | 持续更新，以 `git rev-list --count HEAD` 的实际输出为准（含 1 次合并提交） |
 | 追踪文件 | 204 个；Python 源码约 1.8 万行 |
-| 远端链接 | 待建：__________（建好后把 HTTPS 链接填到 README 与本表） |
+| 远端链接 | https://github.com/linchar-p/tcm-rag-qa （公开仓库） |
+| 远端分支 | `main`、`feature/triage-layer`（均已推送） |
 
 远端建议：Gitee / GitHub / CNB 私有仓库；仓库名建议 `tcm-rag-qa`。
 
@@ -84,17 +85,13 @@ git show --stat 8e05c56                # 查看合并提交改了哪些文件
 中的下载/生成步骤复现；`outputs/exp50/` 下的指标 json、显著性检验 json、逐题明细 jsonl、
 实验记录 md 全部入库，保证结果可核对。
 
-## 建远端并推送（用户操作，一步一命令）
+## 建远端与推送记录（已完成）
 
-```bash
-# 1. 在 Gitee/GitHub/CNB 网页新建私有仓库 tcm-rag-qa，复制 HTTPS 地址
-# 2. 在 D:/tcm-ft 终端执行：
-git remote add origin https://<你的远端地址>/<账号>/tcm-rag-qa.git
-git branch -M main
-git push -u origin main
-git push origin feature/triage-layer
-
-# 3. 验证
-git remote -v
-git log --oneline -5
 ```
+git remote add origin https://github.com/linchar-p/tcm-rag-qa.git
+git push -u origin main
+git push -u origin feature/triage-layer
+```
+
+验证：`git ls-remote --heads origin` 显示 `main`（410911b）与
+`feature/triage-layer`（781ad9b）两条远端分支。
