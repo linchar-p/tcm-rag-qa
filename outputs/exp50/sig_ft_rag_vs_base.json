@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "n_pairs": 358,
+    "bootstrap_B": 10000,
+    "seed": 20261124,
+    "label_old": "base",
+    "label_new": "ft_rag",
+    "old_file": "outputs/exp50/detail/base.jsonl",
+    "new_file": "outputs/exp50/detail/ep003_ft_rag.jsonl"
+  },
+  "metrics": {
+    "rougeL_q": {
+      "name": "ROUGE-L F1",
+      "direction": 1,
+      "mean_base": 0.184586,
+      "mean_ft_rag": 0.255789,
+      "mean_diff": 0.071203,
+      "ci95_low": 0.06279,
+      "ci95_high": 0.079713,
+      "wilcoxon_p": 0.0,
+      "wilcoxon_n_nonzero": 358,
+      "conclusion": "显著变好"
+    },
+    "term_coverage_q": {
+      "name": "术语覆盖率",
+      "direction": 1,
+      "mean_base": 0.28923,
+      "mean_ft_rag": 0.379156,
+      "mean_diff": 0.089926,
+      "ci95_low": 0.073784,
+      "ci95_high": 0.106602,
+      "wilcoxon_p": 0.0,
+      "wilcoxon_n_nonzero": 303,
+      "conclusion": "显著变好"
+    },
+    "halluc_density": {
+      "name": "幻觉密度(个/千字)",
+      "direction": -1,
+      "mean_base": 6.416009,
+      "mean_ft_rag": 5.994509,
+      "mean_diff": -0.4215,
+      "ci95_low": -1.429788,
+      "ci95_high": 0.592453,
+      "wilcoxon_p": 0.152269,
+      "wilcoxon_n_nonzero": 235,
+      "conclusion": "不显著(CI含0)"
+    },
+    "halluc_q": {
+      "name": "幻觉词/答案(绝对)",
+      "direction": -1,
+      "mean_base": 1.377095,
+      "mean_ft_rag": 1.148045,
+      "mean_diff": -0.22905,
+      "ci95_low": -0.441341,
+      "ci95_high": -0.019553,
+      "wilcoxon_p": 0.005834,
+      "wilcoxon_n_nonzero": 195,
+      "conclusion": "显著变好"
+    },
+    "trunc_q": {
+      "name": "过短截断(0/1)",
+      "direction": -1,
+      "mean_base": 0.013966,
+      "mean_ft_rag": 0.002793,
+      "mean_diff": -0.011173,
+      "ci95_low": -0.02514,
+      "ci95_high": 0.0,
+      "wilcoxon_p": 0.142213,
+      "wilcoxon_n_nonzero": 6,
+      "conclusion": "不显著(CI含0)"
+    }
+  }
+}

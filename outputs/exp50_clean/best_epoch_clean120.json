@@ -1,0 +1,6 @@
+{
+  "best_epoch": 1,
+  "best_score": 0.8897,
+  "criterion": "ft_rag composite = cov*2 + rougeL/100 - trunc - halluc/10",
+  "n_epochs": 5
+}

@@ -1,0 +1,16 @@
+{
+  "stopped_at": "2026-12-17 16:28:45",
+  "target_epoch": 10,
+  "adapter_dir": "D:\\tcm-ft\\outputs\\exp50\\adapters\\ep010",
+  "processes": [
+    {
+      "pid": 4344,
+      "returncode": 0
+    },
+    {
+      "pid": 8008,
+      "returncode": 1
+    }
+  ],
+  "elapsed_hours": 2.9
+}

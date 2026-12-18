@@ -1,0 +1,51 @@
+{
+  "method": "term_level (harmless if any context term hit)",
+  "n_questions": 358,
+  "n_questions_modified": 104,
+  "n_sentences_dropped": 192,
+  "before": {
+    "rougeL_f1": 25.579,
+    "term_coverage": 0.3792,
+    "halluc_per_answer": 1.148,
+    "avg_len": 203.3
+  },
+  "after": {
+    "rougeL_f1": 25.952,
+    "term_coverage": 0.3666,
+    "halluc_per_answer": 1.0587,
+    "avg_len": 187.3
+  },
+  "delta": {
+    "rougeL_f1": 0.373,
+    "term_coverage": -0.0126,
+    "halluc_per_answer": -0.0893,
+    "avg_len": -16.0
+  },
+  "sig": {
+    "term_coverage": {
+      "obs": -0.0126,
+      "ci95": [
+        -0.0178,
+        -0.0082
+      ],
+      "significant": true
+    },
+    "halluc_per_answer": {
+      "obs": -0.0894,
+      "ci95": [
+        -0.1453,
+        -0.0419
+      ],
+      "significant": true
+    },
+    "rougeL_f1": {
+      "obs": 0.0037,
+      "ci95": [
+        0.0004,
+        0.0082
+      ],
+      "significant": true
+    },
+    "note": "差值=核验后−核验前；CI不含0为显著。幻觉方向为负(降)才算好。"
+  }
+}

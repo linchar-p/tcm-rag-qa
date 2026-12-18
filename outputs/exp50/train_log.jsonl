@@ -1,0 +1,10 @@
+{"epoch": 1, "train_loss": 1.8686, "train_seconds": 1112.0, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 2, "train_loss": 1.7084, "train_seconds": 915.2, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 3, "train_loss": 1.5795, "train_seconds": 900.1, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 4, "train_loss": 1.4647, "train_seconds": 915.7, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 5, "train_loss": 1.3604, "train_seconds": 1089.8, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 6, "train_loss": 1.2655, "train_seconds": 2099.1, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 7, "train_loss": 1.1685, "train_seconds": 963.9, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 8, "train_loss": 1.069, "train_seconds": 1137.3, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 9, "train_loss": 0.9745, "train_seconds": 1138.0, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 10, "train_loss": 0.9013, "train_seconds": 1134.4, "train_samples": 1200, "cumulative": true, "data": "data/train_rag_r3_fast.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}

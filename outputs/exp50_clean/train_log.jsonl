@@ -1,0 +1,5 @@
+{"epoch": 1, "train_loss": 1.8714, "train_seconds": 1035.5, "train_samples": 1173, "cumulative": true, "data": "data/train_rag_r3_fast_clean.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 2, "train_loss": 1.7116, "train_seconds": 1034.5, "train_samples": 1173, "cumulative": true, "data": "data/train_rag_r3_fast_clean.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 3, "train_loss": 1.5835, "train_seconds": 1033.0, "train_samples": 1173, "cumulative": true, "data": "data/train_rag_r3_fast_clean.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 4, "train_loss": 1.4709, "train_seconds": 1038.6, "train_samples": 1173, "cumulative": true, "data": "data/train_rag_r3_fast_clean.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
+{"epoch": 5, "train_loss": 1.3643, "train_seconds": 1033.4, "train_samples": 1173, "cumulative": true, "data": "data/train_rag_r3_fast_clean.jsonl", "lr": 0.0002, "r": 16, "alpha": 32, "max_len": 1536, "grad_accum": 8}
