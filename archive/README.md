@@ -1,6 +1,8 @@
 # archive 归档目录说明
 
-归档日期：2026-12-18。本目录存放**不再参与当前运行与最终评测口径**的历史产物，按原工程目录结构分类保存，便于随时找回；**不纳入 Git**（见 `.gitignore`），可整体删除以释放约 21 GB 空间。
+归档日期：2026-12-18。本目录存放**不再参与当前运行与最终评测口径**的历史产物，按原工程目录结构分类保存；**不纳入 Git**（见 `.gitignore`）。
+
+**2026-12-19 更新**：`outputs/weights/`（历史模型权重，20.4 GB）已删除以释放 D 盘空间——纯权重可用 `scripts/train_*.py` + 保留的训练语料重建，且不影响报告数字。`outputs/weights/` 以外的内容（早期实验数据、旧语料、旧脚本、旧文档）**全部保留**，当前 `archive/` 约 347 MB。
 
 当前工程运行（`scripts/web_demo.py`）与最终口径（`outputs/exp50/`、`docs/需求分析.md`）所需文件均在 `outputs/`、`data/` 原位保留，**未移入本目录**。
 
@@ -8,8 +10,8 @@
 
 | 路径 | 内容 | 大小 |
 |---|---|---:|
-| `outputs/weights/` | 历史模型权重与适配器 | 21 GB |
-| `outputs/experiments/` | 历史实验目录（非最终口径） | 156 MB |
+| ~~`outputs/weights/`~~ | ~~历史模型权重与适配器~~ **已于 2026-12-19 删除** | — |
+| `outputs/experiments/` | 历史实验目录（非最终口径，含一手 results.json / 逐题 gen / sig 检验 / 图） | 156 MB |
 | `outputs/files/` | 散落在 outputs 顶层的旧日志/旧图/旧对比文件 | 528 KB |
 | `data/` | 历史数据版本（旧训练语料、旧检索上下文） | 189 MB |
 | `scripts/` | 一次性脚本（PPT 修订、开题稿修改、旧报告生成） | 504 KB |
@@ -17,7 +19,7 @@
 | `docs/` | 旧版开题报告（19 篇基线版，已被 v4 取代） | 1.1 MB |
 | `trash/` | 确认无用的文件（tt.json、空的 web_demo 日志），可随时删 | 4 KB |
 
-## outputs/weights/ 明细
+## outputs/weights/ 明细（已删除，仅留档说明曾归档内容）
 
 | 目录 | 说明 |
 |---|---|
@@ -49,5 +51,6 @@ PPT 制作与修订（`make_ppt.py`、`build_ppt*.py`、`fix_ppt_*.py`、`revise
 
 ## 如何恢复 / 删除
 
-- **恢复**：把对应子目录移回原路径即可（如 `archive/outputs/weights/retrain_r1/` → `outputs/retrain_r1/`）。`archive/outputs/weights/exp50_adapters/ep001` 恢复时需放回 `outputs/exp50/adapters/ep001`。
-- **删除**：确认不需要后可直接删除 `archive/`，不会影响 `web_demo.py` 与 `exp50` 证据复算。
+- **恢复实验数据**：把对应子目录移回原路径即可（如 `archive/outputs/experiments/exp_ab_week/` → `outputs/exp_ab_week/`）。
+- **权重已删**：早期模型权重无法从本目录恢复；如需重建，用保留的 `data/train_rag_*.jsonl` 语料 + `scripts/train_*.py` 重新训练。基座模型仍在 `models/Qwen2.5-1.5B-Instruct`，最终适配器 `outputs/exp50/adapters/ep003` 未动。
+- **删除**：`outputs/weights/` 已删；剩余 347 MB 为早期实验一手数据，建议保留。若确认不需要，可整体删除 `archive/`，不影响 `web_demo.py` 与 `exp50` 证据复算。
