@@ -7,7 +7,7 @@
 ## 1. 当前实现
 
 - **基座**：Qwen2.5-1.5B-Instruct（约 15.4 亿参数，28 层，隐藏维 1536，bf16，上下文 32768）。
-- **微调**：QLoRA / 4bit NF4，r=16，α=32， dropout=0.05，学习率 2e-4；推荐生成器为 R2 高依据重训适配器 `outputs/retrain_r2/adapter`。
+- **微调**：QLoRA / 4bit NF4，r=16，α=32， dropout=0.05，学习率 2e-4；网页生成器为论文终版 `outputs/exp50/adapters/ep003`（全量 358 题评测的最优轮次），与论文数据口径一致。
 - **检索**：bge-base-zh-v1.5 top10 + bge-reranker-v2-m3 精排 top5 + BM25/向量 RRF（α=0.5）+ reverse 重打包。
 - **推理依据层**：句级二元组覆盖度溯源（阈值 0.30）、证候鉴别并列候选、反畏药对前置扫描、14 条红旗征分诊规则。
 - **交互**：Gradio 三标签页面（问答 / 历史记录 / 系统说明），SQLite 持久化历史，本地运行不依赖云端 API。
@@ -37,7 +37,7 @@ models/                 基座与检索模型权重（不入库）
 outputs/exp50/          逐轮训练与 358 题全量评测证据（指标、逐题明细、显著性检验；ep003 适配器保留）
 outputs/exp50_clean/    方向 2 清洗语料重训的 120 题对照证据
 outputs/index/          向量索引（不入库）
-outputs/retrain_r2/     R2 LoRA 适配器（web_demo 当前加载，不入库）
+outputs/exp50/          网页加载 ep003 适配器；R2 为其前身（历史对照，不入库）
 outputs/reason_layer/   推理依据层与分诊层证据 json 与说明（入库）
 outputs/REPORT_PACKAGE/ 实验总表与汇报摘要（入库）
 outputs/eval_v2/        评测结果汇总（仅 results.json 入库）

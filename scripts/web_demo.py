@@ -7,12 +7,15 @@
 #
 # 2026-11-25 更新：生成器由旧 R0 适配器切换为 R2（高依据数据增强，推荐模型）；
 #                  新增实时检索注入【参考资料】，保证与 R2 训练/评测格式对齐。
+# 2026-12-19 更新：生成器切换为论文终版 exp50/ep003（全量 358 题评测的最优轮次），
+#                  与论文数据口径一致；旧 R2 在「人参的功效」上逐句溯源仅 1/5，
+#                  ep003 为 5/5，差异来自模型答案格式而非知识库数据缺失。
 # 2026-11-30 更新①：补齐历史记录查询功能——SQLite 持久化，支持关键词/日期检索与清空。
 # 2026-11-30 更新②：界面升级为学术风格三标签布局——问答卡片 + 来源卡片 +
 #                  侧边栏系统说明 + 历史统计表格 + 系统说明页；检索/生成后端不变。
 # 2026-12-13 更新③：新增「推理依据层」——句级溯源、证候鉴别并列、配伍禁忌拦截。
 #                  生成链路不变，只在答案之外加一层确定性核验，不引入新的幻觉。
-import os, sys, html
+import os, sys, html, re
 import numpy as np
 import pandas as pd
 import torch
@@ -32,7 +35,7 @@ import triage_layer as TL   # 2026-12-14：分诊层（红旗征→等级，纯�
 
 # ---------- 路径配置 ----------
 MODEL_DIR   = os.path.join(BASE, "models", "Qwen2.5-1.5B-Instruct")
-ADAPTER     = os.path.join(BASE, "outputs", "retrain_r2", "adapter")   # R2 推荐模型
+ADAPTER     = os.path.join(BASE, "outputs", "exp50", "adapters", "ep003")  # 论文终版：全量358题最优轮次
 EMB_MODEL   = os.path.join(BASE, "models", "bge-base-zh-v1.5")
 RERANK_MODEL= os.path.join(BASE, "models", "bge-reranker-v2-m3")
 IDX         = os.path.join(BASE, "outputs", "index")
@@ -62,7 +65,7 @@ base = AutoModelForCausalLM.from_pretrained(
 model = PeftModel.from_pretrained(base, ADAPTER, device_map="auto")
 model.eval()
 tok = AutoTokenizer.from_pretrained(MODEL_DIR, trust_remote_code=True)
-print("生成器加载完成（R2 适配器）", flush=True)
+print("生成器加载完成（exp50/ep003 终版适配器）", flush=True)
 
 # ---------- ③ 检索编码器（bge-base-zh）----------
 etok = AutoTokenizer.from_pretrained(EMB_MODEL, trust_remote_code=True)
@@ -147,10 +150,10 @@ TOP_BANNER = """
 <div id="tc-banner">
   <div class="tc-banner-text">
     <h1>中医药智能问答系统</h1>
-    <p>检索增强生成 · Qwen2.5-1.5B + R2 领域微调 · 证据可溯源</p>
+    <p>检索增强生成 · Qwen2.5-1.5B + 领域微调（终版 ep003） · 证据可溯源</p>
   </div>
   <div class="tc-badges">
-    <span class="tc-badge">R2 生成器</span>
+    <span class="tc-badge">ep003 终版生成器</span>
     <span class="tc-badge">bge 检索 + 重排</span>
     <span class="tc-badge">top5 证据</span>
   </div>
@@ -185,8 +188,43 @@ SOURCE_PLACEHOLDER = """
 """
 
 
+_CIRCLED = {1: "①", 2: "②", 3: "③", 4: "④", 5: "⑤",
+            6: "⑥", 7: "⑦", 8: "⑧", 9: "⑨", 10: "⑩"}
+
+
+def clean_source_text(s):
+    """只清洗「展示」：去掉 LaTeX 残留、PUA 乱码符与 PDF 抽取造成的重复片段。
+    注意：不改检索、不改送进模型的 context、不改溯源判定，论文数据口径不受影响。"""
+    s = s or ""
+    s = s.replace("\uf0f3", "·").replace("\uf0b7", "·")
+    s = re.sub(r"[\ue000-\uf8ff]", "", s)                       # 私用区乱码符
+    s = re.sub(r"\$?\\textcircled\{(\d+)\}\$?",
+               lambda m: _CIRCLED.get(int(m.group(1)), m.group(1)), s)
+    s = s.replace("$", "")                                      # 公式定界符
+    for a, b in (("\\sim", "~"), ("\\%", "%"), ("\\&", "&"), ("\\_", "_"),
+                 ("\\times", "×"), ("\\cdot", "·"), ("\\leq", "≤"),
+                 ("\\geq", "≥"), ("\\pm", "±"), ("\\alpha", "α"), ("\\beta", "β")):
+        s = s.replace(a, b)
+    s = re.sub(r"\\(?:mathrm|mathbf|text|mathbb)\s*\{?\s*([^{}]*?)\s*\}?", r"\1", s)
+    s = re.sub(r"\\(?:left|right|displaystyle|quad)", "", s)
+    s = re.sub(r"\^\{?([^{}]{1,6})\}?", r"^\1", s)
+    s = re.sub(r"_\{?([^{}]{1,6})\}?", r"_\1", s)
+    s = re.sub(r"[{}]", "", s)                                  # 残留成对/孤立花括号
+    # 中文之间的空格去掉，英文/数字间保留
+    s = re.sub(r"(?<=[\u4e00-\u9fa5，。、；：（）「」])\s+"
+               r"(?=[\u4e00-\u9fa5，。、；：（）「」])", "", s)
+    for _ in range(4):                                          # PDF 逐字稿重复片段
+        prev = s
+        s = re.sub(r"(.{4,40}?)\1{1,}", r"\1", s)
+        if s == prev:
+            break
+    s = re.sub(r"\s*([，。、；：])", r"\1", s)
+    s = re.sub(r"([，。、；：])\1+", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def build_source_cards(picked):
-    """把命中的知识块渲染成可核对的来源卡片，文本全部转义。"""
+    """把命中的知识块渲染成可核对的来源卡片，文本清洗后全部转义。"""
     if not picked:
         return SOURCE_PLACEHOLDER
     cards = []
@@ -194,7 +232,7 @@ def build_source_cards(picked):
     for i, c in enumerate(reversed(picked), 1):
         src = html.escape(str(c.get("source", "未知来源")))
         title = html.escape(str(c.get("title", "无标题")))
-        text = html.escape(str(c.get("text", ""))[:150])
+        text = html.escape(clean_source_text(str(c.get("text", "")))[:150])
         cards.append(
             '<div class="src-card">'
             f'<div class="src-head"><span class="src-no">{i}</span>'
@@ -320,6 +358,11 @@ def build_reason_panel(trace, diff, warnings, mentions, picked):
         if s["n_unsupported"]:
             out.append('<div class="rx-note">标红句在本次 top5 证据中找不到对应原文，'
                        '可能是模型凭参数记忆补的，建议以参考依据卡片为准。</div>')
+            if s["n_unsupported"] == s["n_claim"]:
+                out.append('<div class="rx-note rx-warn2">本轮全部断言句都未命中原文：'
+                           '这类泛化的就医/生活建议（休息、保暖、就医等）本就不在中医药知识块的'
+                           '收录范围内，属知识库覆盖边界，不是数据缺失。'
+                           '如需可溯源的回答，请改问具体方剂、药材、证型或经典条文。</div>')
 
     out.append("</div>")
     return "".join(out)
@@ -442,15 +485,18 @@ CSS = """
         --tc-gold:#b8863f; --tc-bg:#f4f7fa; --tc-card:#ffffff; --tc-line:#e1e8ef;
         --tc-muted:#63758a; }
 body { background: var(--tc-bg) !important; color: var(--tc-ink) !important; }
-#tc-banner { background: linear-gradient(120deg, var(--tc-green) 0%, var(--tc-green2) 100%);
-  border-radius: 14px; padding: 22px 28px; color: #fff; margin-bottom: 16px;
+/* 横幅改为浅蓝底 + 深蓝字：深蓝底白字在投影/截图下字发虚，浅底对比更清楚 */
+#tc-banner { background: linear-gradient(120deg, #e8f1fa 0%, #d6e8f7 100%);
+  border: 1px solid #c3daf0; border-radius: 14px; padding: 22px 28px;
+  color: #173a5e; margin-bottom: 16px;
   display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-  box-shadow: 0 6px 20px rgba(30,78,121,.18); }
-.tc-banner-text h1 { font-size: 24px; font-weight: 700; margin: 0 0 6px; letter-spacing: 1px; }
-.tc-banner-text p { margin: 0; font-size: 13px; opacity: .88; }
+  box-shadow: 0 4px 16px rgba(30,78,121,.10); }
+.tc-banner-text h1 { font-size: 24px; font-weight: 700; margin: 0 0 6px; letter-spacing: 1px;
+  color: #173a5e; }
+.tc-banner-text p { margin: 0; font-size: 13px; color: #31577c; }
 .tc-badges { display: flex; gap: 8px; flex-wrap: wrap; }
-.tc-badge { border: 1px solid rgba(255,255,255,.55); border-radius: 999px;
-  padding: 5px 12px; font-size: 12px; background: rgba(255,255,255,.12); }
+.tc-badge { border: 1px solid #a9c9e6; border-radius: 999px;
+  padding: 5px 12px; font-size: 12px; color: #24547f; background: rgba(255,255,255,.66); }
 #tc-sidebar .tc-card, .tc-card { background: var(--tc-card); border: 1px solid var(--tc-line);
   border-radius: 10px; padding: 14px 16px; margin-bottom: 12px;
   box-shadow: 0 2px 10px rgba(30,78,121,.06); }

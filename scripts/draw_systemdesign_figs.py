@@ -89,7 +89,7 @@ def draw_arch():
     layers = [
         (83, 98, "L1 交互层 · scripts/web_demo.py"),
         (63, 78, "L2 规则与后处理层 · 纯规则，不占显存"),
-        (43, 58, "L3 生成层 · Qwen2.5-1.5B-Instruct + R2 LoRA"),
+        (43, 58, "L3 生成层 · Qwen2.5-1.5B-Instruct + ep003 LoRA"),
         (23, 38, "L4 检索层 · bge 向量召回 + rerank 精排"),
         (3, 18, "L5 数据层 · 知识 / 规则 / 历史"),
     ]
@@ -252,7 +252,7 @@ def draw_proto():
     ax.add_patch(FancyBboxPatch(
         (2, 2), 96, 94, boxstyle="round,pad=0,rounding_size=1.2",
         fc="#FFFFFF", ec=C_BOX_EC, lw=1.6, zorder=1))
-    box(ax, 2, 88, 98, 96, "中医药智能问答系统   |   检索增强生成 · Qwen2.5-1.5B + R2 微调 · 证据可溯源",
+    box(ax, 2, 88, 98, 96, "中医药智能问答系统   |   检索增强生成 · Qwen2.5-1.5B + ep003 终版微调 · 证据可溯源",
         fc=C_KEY_FC, ec=C_KEY_FC, fs=9.2, bold=True, r=0.6)
 
     tabs = [(4, 81, 30, 88, "智能问答（当前）"), (33, 81, 59, 88, "历史记录"), (62, 81, 92, 88, "系统说明")]
