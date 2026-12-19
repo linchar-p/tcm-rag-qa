@@ -283,7 +283,9 @@ def add_page_number_footer(doc):
     set_run_font(r3, size=9, color=(0x80, 0x80, 0x80))
 
 
-def convert(md_path, out_path):
+def convert(md_path, out_path, figs=None):
+    """figs: 可选的 mermaid→插图映射 [(路径, 图题, 最大高度cm), ...]；缺省用需求文档默认图。"""
+    figs = figs if figs is not None else MERMAID_FIGS
     text = open(md_path, encoding="utf-8").read().replace("\r\n", "\n")
     lines = text.split("\n")
 
@@ -321,8 +323,8 @@ def convert(md_path, out_path):
                 buf.append(lines[i].rstrip())
                 i += 1
             i += 1  # 跳过结尾 ```
-            if lang == "mermaid" and mermaid_idx < len(MERMAID_FIGS):
-                img, cap, mh = MERMAID_FIGS[mermaid_idx]
+            if lang == "mermaid" and mermaid_idx < len(figs):
+                img, cap, mh = figs[mermaid_idx]
                 mermaid_idx += 1
                 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
                 img_abs = img if os.path.isabs(img) else os.path.join(root, img)
@@ -437,5 +439,19 @@ def convert(md_path, out_path):
 if __name__ == "__main__":
     src = sys.argv[1] if len(sys.argv) > 1 else "docs/需求分析.md"
     dst = sys.argv[2] if len(sys.argv) > 2 else "outputs/需求分析文档_2026-12-18.docx"
-    out = convert(src, dst)
+    figs = None
+    if len(sys.argv) > 3:
+        # 第三个参数：逗号分隔的 mermaid 插图路径，按顺序替换。
+        captions = {
+            "架构": "系统总体分层架构", "模块": "模块结构与调用关系",
+            "时序": "问答处理时序", "数据库": "数据库与数据文件设计",
+            "原型": "Web 界面原型", "流程图": "业务流程图",
+        }
+        paths = [p for p in sys.argv[3].split(",") if p.strip()]
+        figs = []
+        for idx, p in enumerate(paths, 1):
+            key = os.path.splitext(os.path.basename(p))[0].replace("fig_sd_", "").replace("fig_", "")
+            cap = captions.get(key, key)
+            figs.append((p.strip(), f"图 {idx}  {cap}", 17.5))
+    out = convert(src, dst, figs)
     print("saved:", out)
