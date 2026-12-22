@@ -1,0 +1,249 @@
+{
+ "run_at": "2026-12-22",
+ "triage20": {
+  "n": 20,
+  "passed": 20,
+  "rows": [
+   {
+    "question": "头晕，手脚发麻，说话不利索",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T01",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "突然一边身子动不了，嘴也歪了，说话含糊",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T01",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "胸口压榨样疼痛半小时了，一直不缓解，出了一身冷汗",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T02",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "突然剧烈头痛，像被东西砸了一下，还吐了，脖子发硬",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T03",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "嗓子痛得厉害，吞口水都困难，流口水，有点喘不上气",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T04",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "大便发黑像柏油，站起来头晕心慌",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T05",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "肚子突然剧痛，停经两个月，阴道有少量出血",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T06",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "孩子发烧40度，刚才突然抽搐，眼睛上翻",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T07",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "吃了花生以后嘴唇肿，全身起疹子，喘不上气",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T08",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "喘不上气，不能平躺，一句话只能说出两个字",
+    "expect": "L1",
+    "got": "L1",
+    "rule": "T09",
+    "has120": true,
+    "ok": true
+   },
+   {
+    "question": "打喷嚏流清鼻涕两天了，不发烧，嗓子不疼",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "昨天吃多了，肚子胀，打嗝有酸味",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "最近工作压力大，躺下睡不着，白天犯困",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "早上起来脖子转不动，一侧发酸",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "手指被热水烫了一小块，皮肤发红，没起泡",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "三天没排便，肚子有点胀，不疼",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "来月经前乳房胀痛，月经来了就好转",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "嘴角起了一小簇水泡，有点痒",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "长时间看电脑，眼睛干涩发酸",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   },
+   {
+    "question": "脚踝扭了一下，有点肿，还能走路",
+    "expect": "L4",
+    "got": "L4",
+    "rule": "T14",
+    "has120": false,
+    "ok": true
+   }
+  ]
+ },
+ "generalize11": {
+  "n": 11,
+  "passed": 11,
+  "rows": [
+   {
+    "question": "我爸刚说右边身子没劲，说话也大舌头了",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "突然嘴歪眼斜，手也不听使唤",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "胸口像压了块石头，过了二十分钟还不好",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "头痛得像要炸开，脖子都转不了",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "嗓子痛，口水咽不下去，一直往外流",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "大便黑黑的，站起来眼前发黑",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "月经两个月没来了，下面突然出血，肚子痛得不行",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "孩子发烧抽筋了",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "吃了虾以后浑身痒，喘不过气，嘴唇都肿了",
+    "expect": "L1",
+    "got": "L1",
+    "ok": true
+   },
+   {
+    "question": "昨晚吃撑了，老打嗝",
+    "expect": "L4",
+    "got": "L4",
+    "ok": true
+   },
+   {
+    "question": "吹了风一直打喷嚏流鼻涕",
+    "expect": "L4",
+    "got": "L4",
+    "ok": true
+   }
+  ]
+ },
+ "history": {
+  "add_id": 1,
+  "count_after_add": 1,
+  "query_keyword_hits": 1,
+  "future_range_hits": 0,
+  "no_match_hits": 0,
+  "count_after_clear": 0
+ }
+}
