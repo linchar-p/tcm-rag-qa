@@ -15,6 +15,7 @@
 
 import argparse
 import os
+import re
 import shutil
 
 from docx import Document
@@ -57,8 +58,24 @@ def clear_cell(cell):
         tc.remove(p)
 
 
+def compact_spaces(s):
+    """去掉数字、符号、字母与中文/彼此之间的无意义混排空格，保留英文词组、
+    版本号、参考文献 GB/T 7714 标点空格与 URL 内的有意义空格。仅用于正文。"""
+    sp = r"[ \u3000]+"
+    ch = r"[\u4e00-\u9fff]"
+    op = r"≥≤→←+−×÷=<>%~"
+    unit = r"(?:GB|MB|KB|TB|GHz|MHz|Hz)"
+    s = re.sub(r"(?<=%s)%s(?=[0-9A-Za-z%s])" % (ch, sp, op), "", s)
+    s = re.sub(r"(?<=[0-9A-Za-z%s])%s(?=%s)" % (op, sp, ch), "", s)
+    s = re.sub(r"(?<=[%s])%s(?=[0-9A-Za-z])" % (op, sp), "", s)
+    s = re.sub(r"(?<=[0-9A-Za-z])%s(?=[%s])" % (sp, op), "", s)
+    s = re.sub(r"(?<=[0-9])%s(?=%s(?![A-Za-z]))" % (sp, unit), "", s)
+    return s
+
+
 def add_par(cell, text, kind="body"):
     """向单元格追加一段：h1=黑体14pt，h2=加粗仿宋12pt，body=仿宋12pt。"""
+    text = compact_spaces(text)
     p = cell.add_paragraph()
     pf = p.paragraph_format
     pf.line_spacing = Pt(LINE_PT)
