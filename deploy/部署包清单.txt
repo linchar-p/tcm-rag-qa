@@ -1,0 +1,39 @@
+中医药 RAG 智能问答系统 部署包清单（2026-12-22）
+================================================
+
+一、包内文件
+  Dockerfile                  GPU 镜像构建文件（pytorch 2.6.0 + CUDA 12.4 运行时）
+  docker-compose.yml          单机 GPU 编排文件（端口 7860，只读挂载模型与数据）
+  .dockerignore               构建上下文白名单（模型/知识库/索引/归档不进镜像）
+  requirements.txt            Windows 开发环境完整依赖快照（110 个包）
+  requirements-docker.txt     Docker(Linux) 依赖子集（107 个包）
+  deploy/start_web.bat        Windows 一键启动（先自检环境，再启动网页）
+  deploy/start_web.sh         Linux/macOS 宿主机启动脚本
+  deploy/部署包清单.txt       本文件
+  scripts/                    全部 Python 源码（含 web_demo.py、check_deploy.py 等）
+  data/                       运行所需 5 个规则表（triage_rules / contra_rules / syndrome_kb / lexicon / symptom_alias）
+
+二、包外资产（体积较大，需单独准备）
+  models/Qwen2.5-1.5B-Instruct        基座模型，约 2.9 GB
+  models/bge-base-zh-v1.5             向量模型，约 391 MB
+  models/bge-reranker-v2-m3           重排模型，约 2.1 GB
+  outputs/index/bge_chunks_emb.npy    向量索引，约 101 MB（由 scripts/build_dense_index.py 生成）
+  outputs/exp50/adapters/ep003        论文终版 LoRA 适配器，约 71 MB
+  data/kb_chunks.jsonl                知识库分块，68,868 块，约 65 MB
+  放置位置须与工程根目录结构一致；缺失项可用 scripts/check_deploy.py 自检。
+
+三、最短启动步骤（Windows，工程根目录）
+  1) python -m venv venv
+  2) venv\Scripts\python.exe -m pip install -r requirements.txt
+  3) 准备第二节中的模型、索引、适配器与知识库
+  4) venv\Scripts\python.exe scripts\check_deploy.py      （或双击 deploy\start_web.bat）
+  5) 浏览器访问 http://127.0.0.1:7860
+
+四、Docker 启动（需 NVIDIA Container Toolkit）
+  docker compose up -d --build
+  docker compose logs -f tcm-web
+  访问 http://127.0.0.1:7860
+
+五、验证状态
+  Windows 本地部署：已实测通过（环境自检 24/24，首页 HTTP 200，三项核心功能问答实测通过）
+  Docker 镜像：已提供 Dockerfile 与 docker-compose.yml；开发机未安装 Docker，未执行镜像构建验证

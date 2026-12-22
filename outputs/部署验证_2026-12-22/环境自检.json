@@ -1,0 +1,129 @@
+{
+ "run_at": "2026-12-22",
+ "python": "3.12.7",
+ "base": "D:\\tcm-ft",
+ "passed": 24,
+ "total": 24,
+ "rows": [
+  {
+   "item": "操作系统",
+   "status": "PASS",
+   "detail": "Windows 11 (AMD64)"
+  },
+  {
+   "item": "Python",
+   "status": "PASS",
+   "detail": "3.12.7，解释器 D:\\tcm-ft\\venv\\Scripts\\python.exe"
+  },
+  {
+   "item": "GPU/CUDA",
+   "status": "PASS",
+   "detail": "NVIDIA GeForce RTX 4060 Laptop GPU，显存 8.0GB，torch 2.6.0+cu124，CUDA 12.4"
+  },
+  {
+   "item": "依赖 torch",
+   "status": "PASS",
+   "detail": "2.6.0+cu124"
+  },
+  {
+   "item": "依赖 transformers",
+   "status": "PASS",
+   "detail": "5.19.0"
+  },
+  {
+   "item": "依赖 peft",
+   "status": "PASS",
+   "detail": "0.21.2"
+  },
+  {
+   "item": "依赖 bitsandbytes",
+   "status": "PASS",
+   "detail": "0.50.2"
+  },
+  {
+   "item": "依赖 gradio",
+   "status": "PASS",
+   "detail": "6.30.0"
+  },
+  {
+   "item": "依赖 numpy",
+   "status": "PASS",
+   "detail": "2.5.2"
+  },
+  {
+   "item": "依赖 pandas",
+   "status": "PASS",
+   "detail": "3.0.6"
+  },
+  {
+   "item": "依赖 accelerate",
+   "status": "PASS",
+   "detail": "1.15.0"
+  },
+  {
+   "item": "依赖 safetensors",
+   "status": "PASS",
+   "detail": "0.8.0"
+  },
+  {
+   "item": "资产 基座模型目录",
+   "status": "PASS",
+   "detail": "models/Qwen2.5-1.5B-Instruct/config.json（2.9GB）"
+  },
+  {
+   "item": "资产 向量模型目录",
+   "status": "PASS",
+   "detail": "models/bge-base-zh-v1.5/config.json（390.7MB）"
+  },
+  {
+   "item": "资产 重排模型目录",
+   "status": "PASS",
+   "detail": "models/bge-reranker-v2-m3/config.json（2.1GB）"
+  },
+  {
+   "item": "资产 终版适配器",
+   "status": "PASS",
+   "detail": "outputs/exp50/adapters/ep003/adapter_config.json（70.5MB）"
+  },
+  {
+   "item": "资产 知识库分块",
+   "status": "PASS",
+   "detail": "data/kb_chunks.jsonl（64.5MB）"
+  },
+  {
+   "item": "资产 向量索引",
+   "status": "PASS",
+   "detail": "outputs/index/bge_chunks_emb.npy（100.9MB）"
+  },
+  {
+   "item": "资产 分诊规则表",
+   "status": "PASS",
+   "detail": "data/triage_rules.json（9.3KB）"
+  },
+  {
+   "item": "资产 配伍禁忌规则",
+   "status": "PASS",
+   "detail": "data/contra_rules.json（4.8KB）"
+  },
+  {
+   "item": "资产 证候知识表",
+   "status": "PASS",
+   "detail": "data/syndrome_kb.json（133.8KB）"
+  },
+  {
+   "item": "资产 领域术语表",
+   "status": "PASS",
+   "detail": "data/lexicon.json（151.3KB）"
+  },
+  {
+   "item": "资产 症状别名表",
+   "status": "PASS",
+   "detail": "data/symptom_alias.json（2.6KB）"
+  },
+  {
+   "item": "端口 7860",
+   "status": "PASS",
+   "detail": "已被占用（若为已启动的问答服务可直接访问）"
+  }
+ ]
+}

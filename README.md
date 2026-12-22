@@ -50,6 +50,11 @@ reports/周报/            每周进展记录
 中医药资料/              原始资料 766 份（不入库）
 archive/                历史归档（旧权重、旧数据版本、旧实验、一次性脚本），不入库，见 archive/README.md
 requirements.txt        当前环境依赖快照
+Dockerfile / docker-compose.yml / .dockerignore / requirements-docker.txt
+                        Docker GPU 单机部署文件（开发机未安装 Docker，未做镜像构建验证）
+deploy/                 一键启动脚本（start_web.bat / start_web.sh）与部署包清单
+scripts/check_deploy.py 部署环境自检（24 项，支持 --json 落盘）
+outputs/部署验证_2026-12-22/  部署实测证据（环境自检、首页截图、演示实测、启动日志）
 ```
 
 归档说明：2026-12-18 把不再参与运行与评测的历史产物移入 `archive/`（21 GB），目录结构与原工程一致（`archive/outputs/weights/`、`experiments/`、`data/`、`scripts/`）。当前运行（`web_demo.py`）与最终口径（`exp50` + `docs/需求分析.md`）所需文件均保留在 `outputs/` 与 `data/` 原位，未受影响。
@@ -104,4 +109,4 @@ venv\Scripts\python.exe scripts\web_demo.py
 - 1.5B 基座 + 8GB 显存存在能力上限；生成答案长度与幻觉密度仍受检索天花板约束。
 - 溯源是句级二元组覆盖度代理指标，不是人工逐句标注；阈值 0.20/0.30/0.40 分别对应 72.98%/61.5%/53.32%。
 - 急症/轻症各 10 条为自建小样本，仅作现状描述，不作统计推断。
-- 待补：Dockerfile、用户手册、3–5 分钟演示视频、组内互评表（如学院要求）。
+- 待补：用户手册、3–5 分钟演示视频、组内互评表（如学院要求）。

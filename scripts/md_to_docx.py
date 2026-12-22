@@ -354,6 +354,19 @@ def convert(md_path, out_path, figs=None):
             add_table(doc, header, rows, aligns)
             continue
 
+        # 引用块（> 开头）：去掉标记，缩进 + 小号灰蓝字
+        if line.lstrip().startswith(">"):
+            content = line.lstrip()[1:].strip()
+            if content:
+                p = doc.add_paragraph()
+                p.paragraph_format.left_indent = Cm(0.35)
+                p.paragraph_format.space_before = Pt(1)
+                p.paragraph_format.space_after = Pt(2)
+                p.paragraph_format.line_spacing = 1.35
+                add_inline(p, content, size=10.5, color=(0x3A, 0x4E, 0x63))
+            i += 1
+            continue
+
         # 分隔线
         if re.fullmatch(r"-{3,}|\*{3,}", line.strip()):
             i += 1
@@ -446,11 +459,13 @@ if __name__ == "__main__":
             "架构": "系统总体分层架构", "模块": "模块结构与调用关系",
             "时序": "问答处理时序", "数据库": "数据库与数据文件设计",
             "原型": "Web 界面原型", "流程图": "业务流程图",
+            "部署拓扑": "单机部署拓扑与资产挂载关系",
+            "部署首页": "部署完成后的系统首页（实测截图）",
         }
         paths = [p for p in sys.argv[3].split(",") if p.strip()]
         figs = []
         for idx, p in enumerate(paths, 1):
-            key = os.path.splitext(os.path.basename(p))[0].replace("fig_sd_", "").replace("fig_", "")
+            key = os.path.splitext(os.path.basename(p))[0].replace("fig_deploy_", "").replace("fig_sd_", "").replace("fig_", "")
             cap = captions.get(key, key)
             figs.append((p.strip(), f"图 {idx}  {cap}", 17.5))
     out = convert(src, dst, figs)

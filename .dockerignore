@@ -1,0 +1,9 @@
+# 构建上下文采用白名单：镜像只需要代码与 Linux 依赖清单。
+# 模型权重(5.5G)、知识库(64M)、索引(101M)、归档(347M)、venv 一律不进构建上下文。
+*
+!scripts/
+!scripts/**
+!requirements-docker.txt
+scripts/__pycache__/
+**/__pycache__/
+**/*.pyc

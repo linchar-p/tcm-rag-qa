@@ -639,12 +639,18 @@ with gr.Blocks(title="中医药智能问答系统（RAG）") as demo:
             gr.Markdown(ABOUT_MD)
 
 if __name__ == "__main__":
+    # 2026-12-22：支持环境变量覆盖监听地址/端口，便于 Docker 与局域网部署；
+    # 不设置时保持默认 127.0.0.1:7860，本机使用行为不变。
+    HOST = os.environ.get("TCM_WEB_HOST", "127.0.0.1")
+    PORT = int(os.environ.get("TCM_WEB_PORT", "7860"))
+    SHARE = os.environ.get("TCM_WEB_SHARE", "0") == "1"
+    print(f"访问地址：http://{HOST}:{PORT}", flush=True)
     try:
-        demo.launch(server_name="127.0.0.1", server_port=7860, share=False,
+        demo.launch(server_name=HOST, server_port=PORT, share=SHARE,
                     css=CSS, theme=gr.themes.Soft(primary_hue="blue"))
     except OSError as e:
         if "Cannot find empty port" in str(e):
-            print("⚠️ 7860 端口已被占用 —— 说明网页问答服务已经在运行了。")
-            print("   请直接打开浏览器访问： http://127.0.0.1:7860")
+            print(f"⚠️ {PORT} 端口已被占用 —— 说明网页问答服务已经在运行了。")
+            print(f"   请直接打开浏览器访问： http://127.0.0.1:{PORT}")
         else:
             raise

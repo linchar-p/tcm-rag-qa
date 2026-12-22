@@ -1,0 +1,36 @@
+# 中医药 RAG 智能问答系统 —— Docker Compose 单机 GPU 部署
+# 用法（在 D:/tcm-ft 目录）：docker compose up -d --build
+# 访问：http://127.0.0.1:7860
+# 前置：已安装 Docker Desktop / Docker Engine + NVIDIA Container Toolkit；
+#       本机已按 docs/部署说明 准备好 models/、outputs/index/、outputs/exp50/adapters/ep003/。
+services:
+  tcm-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tcm-rag-qa:1.0
+    container_name: tcm-rag-web
+    ports:
+      - "7860:7860"
+    environment:
+      TCM_WEB_HOST: "0.0.0.0"
+      TCM_WEB_PORT: "7860"
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+    volumes:
+      # 大体积资产只读挂载，避免打进镜像
+      - ./models:/workspace/models:ro
+      - ./data:/workspace/data:ro
+      - ./outputs/index:/workspace/outputs/index:ro
+      - ./outputs/exp50/adapters/ep003:/workspace/outputs/exp50/adapters/ep003:ro
+      # 历史记录数据库与导出文件需要可写
+      - ./outputs/history:/workspace/outputs/history
+    shm_size: "4g"
+    restart: unless-stopped
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
