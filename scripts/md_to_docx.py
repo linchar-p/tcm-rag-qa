@@ -169,7 +169,6 @@ def add_table(doc, header, rows, aligns):
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     t.autofit = False
     cell_margins(t)
-    repeat_header(t.rows[0])
 
     widths = compute_col_widths(header, rows)
     tblpr = t._tbl.tblPr
@@ -189,6 +188,7 @@ def add_table(doc, header, rows, aligns):
         cs = OxmlElement("w:cantSplit")
         cs.set(qn("w:val"), "true")
         trpr.append(cs)
+    repeat_header(t.rows[0])
 
     for j in range(ncol):
         c = t.rows[0].cells[j]

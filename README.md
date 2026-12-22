@@ -56,7 +56,7 @@ requirements.txt        当前环境依赖快照
 
 ## 4. 环境与启动
 
-依赖快照来自 Python 3.13 + CUDA 12.4 的 Windows 环境；关键版本：torch 2.6.0+cu124、transformers 5.19.0、peft 0.21.2、bitsandbytes 0.50.2、gradio 6.30.0。
+依赖快照来自 Python 3.12.7 + CUDA 12.4 的 Windows 环境；关键版本：torch 2.6.0+cu124、transformers 5.19.0、peft 0.21.2、bitsandbytes 0.50.2、gradio 6.30.0。
 
 **在哪敲命令**（Windows 终端，工程根目录 `D:/tcm-ft`）：
 
