@@ -461,11 +461,14 @@ if __name__ == "__main__":
             "原型": "Web 界面原型", "流程图": "业务流程图",
             "部署拓扑": "单机部署拓扑与资产挂载关系",
             "部署首页": "部署完成后的系统首页（实测截图）",
+            "首页标注": "系统首页与功能分区（实测截图标注）",
+            "操作流程": "一次完整问答的用户操作流程",
+            "历史记录页": "历史记录页组成示意（按界面控件绘制）",
         }
         paths = [p for p in sys.argv[3].split(",") if p.strip()]
         figs = []
         for idx, p in enumerate(paths, 1):
-            key = os.path.splitext(os.path.basename(p))[0].replace("fig_deploy_", "").replace("fig_sd_", "").replace("fig_", "")
+            key = os.path.splitext(os.path.basename(p))[0].replace("fig_deploy_", "").replace("fig_sd_", "").replace("fig_manual_", "").replace("fig_", "")
             cap = captions.get(key, key)
             figs.append((p.strip(), f"图 {idx}  {cap}", 17.5))
     out = convert(src, dst, figs)
