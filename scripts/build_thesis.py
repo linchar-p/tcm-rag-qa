@@ -129,14 +129,15 @@ def add_figure(doc, path, caption):
     pf = p.paragraph_format
     pf.space_before = Pt(4)
     pf.space_after = Pt(0)
-    # 按可用宽度缩放，过高时按最大高度 12.6cm 收束
+    pf.keep_with_next = True  # 图与题注保持同页，避免跨页分离
+    # 按可用宽度缩放，过高时按最大高度 14.0cm 收束
     from PIL import Image
     with Image.open(path) as im:
         w, h = im.size
     width_cm = 13.6
     height_cm = width_cm * h / w
-    if height_cm > 12.6:
-        height_cm = 12.6
+    if height_cm > 14.0:
+        height_cm = 14.0
         width_cm = height_cm * w / h
     p.add_run().add_picture(path, width=Cm(width_cm))
     add_caption(doc, caption, above=False)
