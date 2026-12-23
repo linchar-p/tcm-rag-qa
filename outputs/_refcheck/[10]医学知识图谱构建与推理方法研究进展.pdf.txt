@@ -1,0 +1,324 @@
+
+--- PAGE 1 ---
+医学知识图谱构建与推理方法研究进展
+赖鸿皓
+1a，刘嘉艺
+1a，杨美程
+2，王宇彤
+3，叶紫莹
+1a，常兆斌
+4，葛  龙
+1a,1b,1c,1d
+1  兰州大学  a 公共卫生学院，b 基础医学院， c 中国医学科学院循证评价与指南研究创新单元，d 甘肃省循
+证医学重点实验室，甘肃 兰州 730000；2  香港大学 护理学院，中国 香港  999077；3  珠海科技学院 智能
+制造与航空学院，广东 珠海  519000；4  兰州理工大学 计算机与人工智能学院，甘肃 兰州 730050
+收稿日期： 2025-03-01    修回日期：2026-03-04    接受日期：2026-03-11
+基金项目：兰州大学中央高校基本科研业务费专项资金-杰出青年支持计划项目（1zujbky-2024-oy11）；中医药创新团队及人才支持计
+划-国家中医药多学科交叉创新团队项目（ZYYCXTD-D-202401）
+作者简介：赖鸿皓，男，博士研究生，研究方向为数智循证医学，e-mail： enenlhh@outlook.com；
+葛  龙，男，教授，博士研究生导师，博士，教育部青年长江学者获得者，研究方向为数智循证医学，
+e-mail： gelong2009@163.com，通信作者
+摘要：医学文献与电子病历数据增长迅速，但大量信息仍为非结构化文本，大语言模型在医学问答中易出现事实性偏
+差与幻觉。医学知识图谱将疾病、药物、症状、基因等构建为可计算语义网络，为数智循证提供结构化知识底座。本
+研究围绕构建—推理—应用全链路，比较知识图谱嵌入与神经符号推理的取舍关系，评估医学知识图谱与检索增强生
+成融合的增益与局限；并指出临床转化仍面临标注成本高、可追溯性不足等挑战，未来可从人机协同、可解释推理与
+跨机构互操作等方向推进。
+关键词：实体识别；关系抽取；知识推理；智能问答；大语言模型；检索增强生成
+中图分类号：R319.1
+文献标识码：A
+DOI：10.13885/j.issn.2097-681X.T20260022
+Research progress in construction and reasoning
+methods of medical knowledge graphs
+LAI Honghao
+1a,  LIU Jiayi
+1a, YANG Meicheng
+2,  WANG Yutong
+3,  YE Ziying
+1a, 
+CHANG Zhaobin
+4,  GE Long
+1a, 1b, 1c, 1d
+1   a   School of Public Health,  b   School of Basic Medical Sciences, Research Unit of Evidence-based Evaluation and 
+Guidelines, Chinese Academy of Medical Sciences, c   Key Laboratory of Evidence Based Medicine and Knowledge 
+Translation of Gansu Province, Lanzhou University, Lanzhou 730000, China; 2   School of Nursing, The University
+of Hong Kong, Hongkong 999077, China; 3   School of Intelligent Manufacturing and Aeronautics, Zhuhai 
+College of Science and Technology, Zhuhai 519000, Guangdong, China; 4   School of Computer Science 
+and Artificial Intelligence, Lanzhou University of Technology, Lanzhou 730050, China
+Abstract： Medical literature and electronic health record data are growing fast, but much information is still 
+unstructured. Large language models often give wrong facts and lead to confusions in medical question an-
+swering. Medical knowledge graphs organize diseases, drugs, symptoms, genes, and other items into comput-
+able semantic networks, providing a structured knowledge foundation for digital-intelligent evidence-based 
+practice. This paper reviewed the full process of construction, reasoning, and application, including the devel-
+opment of medical named entity recognition and relation extraction, compared knowledge graph embedding 
+with neuro-symbolic reasoning, and evaluated the benefits and limits of combining medical knowledge graphs 
+with retrieval-augmented generation. It also showed that clinical use still faces problems such as a high annota-
+tion cost and weak traceability. In the future, progress may come from a human-machine collaboration, inter-
+第52卷 第4期
+2026年4月
+兰州大学学报 （医 学 版）
+Journal of Lanzhou University（Medical Sciences）
+Vol.52  No.4
+Apr. 2026
+
+--- PAGE 2 ---
+目前智能医疗面临数据丰富但知识可计算性
+不足的矛盾：一方面，电子病历等临床数据规模
+快速增长，PubMed年新增文献已超过120万篇
+[1]；
+另一方面，大量信息仍以非结构化文本存在，难
+以直接支持机器推理与可追溯决策。当大语言模
+型试图弥合这一差距时，由于训练语料噪声、知
+识时效性与缺乏领域约束，仍可能生成事实性错
+误回答；例如在医学文本问答数据集基准（用于
+评估模型性能的标准数据集或评测任务）上，
+ChatGPT-4 的准确率约为67.2%
+[2]。因此，如何将
+离散事实组织为可计算的语义结构，仍是面向临
+床智能应用的关键前提。
+医学知识图谱作为一种以实体为节点、以关
+系为边的语义网络，将疾病、药物、症状、基因
+等概念及其复杂关联构建为可计算结构
+[3]。相较
+于通用知识图谱，医学知识图谱具有若干领域特
+性：术语高度专业化且需标准化归一（例如“急
+性心肌梗死”“心梗”需映射到统一编码
+[4]）；关
+系往往具有概率性与时序性；知识来源多模态且
+证据强度分层。医学知识图谱的相关研究也从术
+语体系与受控词表
+[4]逐步扩展到面向电子病历与
+中文场景的抽取与图谱构建
+[5-6]，知识组织范式由
+“术语集合”走向“可推理的语义网络”。在智能
+应用层面，医学知识图谱与大语言模型可形成互
+补：图谱提供可追溯的事实与结构约束，语言模
+型提供自然语言理解与交互能力；检索增强生成
+等方法通过引入图谱检索证据，有望解决部分幻
+觉与知识时效性问题
+[2, 7]。
+然而，现有的技术进展仍难以直接转化为临
+床实际应用。首先，抽取模型在若干基准任务
+（标准评测数据集与任务）上已接近现有上限
+[8-9]，
+继续扩大模型与语料带来的边际收益将逐渐减小，
+同时训练与部署成本将不断上升。其次，基于嵌
+入的推理在链接预测等任务中表现良好，但其机
+制解释与临床语义约束不足，难以支撑高风险决
+策。再次，在大语言模型与医学知识图谱融合的
+检索增强生成框架中，系统性能高度依赖检索覆
+盖与知识一致性；已有工作显示相当比例的错误
+源于检索缺失与跨源冲突
+[2]。此外，自动抽取误
+差、知识更新时效、交互成本与责任归属等工程
+与治理问题，仍会显著影响医生采纳与在真实世
+界的效果
+[10]。
+鉴于此，本研究围绕“可信医学知识图谱的
+构建与推理”这一核心命题，采用问题驱动的视
+角系统评述：（1）从碎片数据到结构化知识：梳
+理医学命名实体识别、关系抽取与知识融合的技
+术演进（规则→统计→深度学习→大语言模型辅
+助），比较不同方法在医学场景下的适用条件与主
+要局限；（2）从符号推理到神经计算：分析知识
+图谱嵌入、逻辑规则、图神经网络与神经符号混
+合系统的关键权衡，讨论效率、可解释性与鲁棒
+性之间的张力；（3）从实验室到临床：评估大语
+言模型与医学知识图谱融合的代表性框架（如
+MedRAG、GraphRAG 等），结合成功案例与失效
+模式，识别技术成熟度与临床需求之间的差距。
+本研究旨在为研究者提供技术选型与研究空
+白的线索，并为临床转化中的系统设计与评估提
+供理论参考。
+1
+从碎片化数据到结构化知识
+从碎片化数据到结构化知识：抽取方法
+抽取方法
+的范式演进与瓶颈
+的范式演进与瓶颈
+将散布于文献、病历与各类数据库中的医学
+知识转化为结构化图谱，首先需要解决知识抽取
+这一基础性问题。总体而言，医学命名实体识别
+与关系抽取经历了从词典或规则到统计学习，再
+到深度学习与预训练模型的演进：规则方法在可
+控场景下精度较高，但召回与泛化能力受限；以
+条件随机场为代表的统计模型依赖特征工程；神
+经网络与预训练语言模型显著提升了基准任务表
+现
+[9, 11]。不同阶段方法在性能、泛化能力、可解释
+性与应用成本方面各有权衡，具体见表1。近期
+研究开始探索引入外部知识约束、弱监督以及大
+语言模型辅助抽取，以缓解标注成本与长尾实体
+等问题。
+pretable reasoning, and cross-institutional interoperability.
+Keywords: entity recognition; relation extraction; knowledge reasoning; intelligent question answering; large 
+language model; retrieval-augmented generation
+第4 期
+赖鸿皓，等： 医学知识图谱构建与推理方法研究进展
+41
+
+--- PAGE 3 ---
+1.1 医学命名实体识别
+从医学文本中自动识别疾病、药物、解剖部
+位及检查、检验项目等实体，是构建医学知识图
+谱的基础环节，该任务即医学命名实体识别，其
+技术路线经历了从规则与词典匹配到统计与深度
+学习，再到预训练语言模型的演进。
+早期规则与词典方法（如基于统一医学语言
+系统的MetaMap）在精确匹配下准确率可达95%
+以上，但召回率仅60% ~ 70%，且无法处理新词与
+变体。为提升召回与泛化，以条件随机场为代表
+的统计方法通过人工设计特征进行序列标注，在
+BioCreative Ⅱ基因与蛋白识别任务中综合识别率
+达72.6%，但特征工程依赖专家经验，泛化能力
+仍有限
+[12]。在此基础上，深度学习方法实现了特
+征自动学习：双向长短时记忆网络条件随机场模
+型通过双向长短时记忆网络捕捉长距离依赖，结
+合条件随机场层进行全局最优序列标注，在
+BC5CDR 化学与疾病识别任务中综合识别率提升
+至84.5%
+[13]，注意力机制的引入进一步强化了对
+关键信息的捕捉。
+随后，预训练语言模型显著提升了医学命名
+实体识别性能。BERT模型
+[11]通过掩码语言建模学
+习通用表示；BioBERT 模型
+[9]在生物医学语料上
+继续预训练，在BC5CDR 等数据集上取得较高综
+合识别率；PubMedBERT
+[8]等模型则进一步讨论了
+领域语料与预训练策略对性能的影响。针对中文
+电子病历，研究多采用领域预训练表示结合序列
+标注结构（如注意力机制条件随机场模型）以缓
+解分词歧义与口语化表述带来的困难
+[14]。
+然而，基准性能提升并不等同于真实场景鲁
+棒性提升。随着模型规模与训练策略复杂化，性
+能增益往往呈现边际递减，计算与部署成本上
+升
+[8]；常用公开数据集多聚焦高频实体与较规整
+文本，对罕见病、嵌套实体与跨句实体等复杂情
+形覆盖不足
+[15]，可能导致对临床文本外推性能的
+高估。中文医学场景还面临分词歧义（如“心肌
+缺血”在基于词的分词中可能被切分为“心肌/缺
+血”，实践中常采用字粒度标注或子词分词以降低
+阶段
+规则/词
+典驱动
+阶段
+统计学
+习阶段
+深度学
+习阶段
+预训练
+语言模
+型阶段
+大语言
+模型辅
+助阶段
+代表方法
+词典匹配、
+正则规则、
+MetaMap
+隐马尔可夫模型、
+条件随机场、
+支持向量机
+卷积神经网络、双
+向长短时记忆网络
+条件随机场模型、
+注意力机制模型、
+联合抽取模型
+BERT、BioBERT、
+PubMedBERT、
+中文医学预
+训练模型
+GPT类模型、指令
+微调模型、提示学
+习、弱监督或自动
+标注
+主要特点
+基于术语词典、专
+家规则和模式匹配
+进行实体识别与关
+系发现
+依赖人工设计的词
+法、句法和上下文
+特征进行序列标注
+或关系分类
+通过神经网络自动
+学习文本表示，减
+少人工特征依赖
+通过大规模通用或
+领域语料预训练获
+取上下文语义表
+示，再针对下游任
+务微调
+利用小样本学习、
+提示学习和生成能
+力辅助抽取、归一
+化、补全与校验
+优势
+可解释性强，在术
+语规范、边界清晰
+的场景中精度较高
+较规则方法具有更
+好的泛化能力，可
+利用上下文信息
+对上下文和长距离
+依赖的建模能力增
+强，显著提升抽取
+性能
+在多项医学命名实
+体识别与医学关系
+抽取任务上取得较
+优表现，对术语歧
+义和上下文理解能
+力更强
+对新任务适应较快，
+可降低部分标注成
+本，支持人机协同
+知识抽取
+局限性
+召回率与泛化能力有
+限，难以处理新词、
+变体和复杂上下文，
+规则维护成本高
+特征工程依赖领域经
+验，迁移能力有限，难
+以对复杂语义和长距离
+依赖进行有效建模
+依赖较大规模标注数
+据，可解释性相对较
+弱，复杂场景下仍可
+能出现误差传播
+训练与部署成本较高，
+性能增益存在边际递
+减，对长尾实体、跨
+句关系和复杂场景仍
+有局限
+存在幻觉、稳定性不
+足、结果一致性和可追
+溯性有限等问题，高风
+险场景需严格验证
+医学场景中的适用性
+适用于术语较规范、
+任务范围明确的小规
+模医学文本处理
+适用于标注数据有
+限、任务定义较明确
+的医学文本抽取场景
+适用于医学命名实体
+识别、关系抽取及联
+合抽取等主流任务
+当前医学知识抽取的
+重要技术路线，适合
+多数标准化抽取任务
+更适合作为知识抽
+取、质控和知识补全
+的辅助工具，而非完
+全替代传统流程
+表1    医学知识抽取方法的演进及其特点比较
+第42卷
+兰州大学学报 （医 学 版）
+42

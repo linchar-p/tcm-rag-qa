@@ -1,0 +1,327 @@
+
+--- PAGE 1 ---
+ 
+ 
+从RAG 到SAGE: 现状与展望
+田永林 
+1, 2    王雨桐 
+1, 2    王兴霞 
+1, 2, 3    杨 静 
+1, 2, 3    沈甜雨 
+4    王建功 
+5    
+范丽丽 
+6    郭 超 
+1, 2    王寿文 
+7    赵 勇 
+8    武万森 
+8    王飞跃 
+2, 3, 7
+摘    要   大模型技术的兴起显著提升了人们获取和利用知识的效率, 但在实际应用中仍然面临着知识受限、迁移障碍和幻
+觉等挑战, 阻碍了可信可靠人工智能系统的构建. 检索增强生成(RAG) 通过利用外接知识库和查询关联的检索有效增强大
+模型的能力水平, 为大模型掌握实时型、行业型及私有型知识提供有力支撑, 进而促进大模型技术向多样场景的快速推广和
+实施. 围绕RAG, 阐述其基本原理、发展现状及典型应用, 并分析其优势和面临的挑战. 在RAG 的基础上, 通过结合搜索
+模块和多级缓存管理模块, 提出RAG 的拓展框架SAGE, 以建立更加灵活和高效的大模型知识外挂工具链.
+关键词   大模型, 检索增强生成, 基础智能, 知识自动化
+引用格式   田永林, 王雨桐, 王兴霞, 杨静, 沈甜雨, 王建功, 范丽丽, 郭超, 王寿文, 赵勇, 武万森, 王飞跃. 从RAG 到SAGE:
+现状与展望. 自动化学报, 2025, 51(6): 1145−1169
+DOI   10.16383/j.aas.c240163        CSTR   32138.14.j.aas.c240163
+From Retrieval-augmented Generation to SAGE: The State of the Art and Prospects
+TIAN Yong-Lin1, 2    WANG Yu-Tong1, 2    WANG Xing-Xia1, 2, 3    YANG Jing1, 2, 3    SHEN Tian-Yu4
+WANG Jian-Gong5    FAN Li-Li6    GUO Chao1, 2    WANG Shou-Wen7
+ZHAO Yong8    WU Wan-Sen8    WANG Fei-Yue2, 3, 7
+Abstract   The emergence of large model technologies has significantly enhanced the efficiency with which humans
+acquire and utilize knowledge. However, in practical applications, they still confront challenges such as constrained
+knowledge, transfer obstacles, and hallucinations, which impede the construction of trustworthy and reliable artifi-
+cial intelligence systems. Retrieval-augmented generation (RAG), by leveraging external knowledge bases and query-
+related retrieval, has effectively strengthened capability of large models and offers strong support for large models to
+master real-time, industry-specific, and private knowledge, thereby facilitating the rapid promotion and implementa-
+tion of large model technologies across diverse scenarios. This paper focuses on RAG, detailing its basic principles,
+current development status, as well as exemplary applications, and analyzing its advantages and the challenges it
+faces. Based on RAG, we propose the extended framework of search-augmented generation and extension by incor-
+porating the search module and multi-level cache management module, aiming to create a more flexible and effi-
+cient knowledge toolchain for large models.
+Key words   Large model, retrieval-augmented generation, foundation intelligence, knowledge automation
+Citation   Tian Yong-Lin, Wang Yu-Tong, Wang Xing-Xia, Yang Jing, Shen Tian-Yu, Wang Jian-Gong, Fan Li-Li, Guo
+Chao, Wang Shou-Wen, Zhao Yong, Wu Wan-Sen, Wang Fei-Yue. From retrieval-augmented generation to SAGE: The
+state of the art and prospects. Acta Automatica Sinica, 2025, 51(6): 1145−1169
+ 
+ 
+ 
+收稿日期 2024-03-29    录用日期 2024-10-05
+Manuscript received March 29, 2024; accepted October 5, 2024
+国家自然科学基金青年基金(62303460), 澳门特别行政区科学技
+术发展基金(0145/2023/RIA3), 中国科协青年人才托举工程
+(YESS20220372) 资助
+Supported by National Natural Science Foundation of China
+(62303460), Science and Technology Development Fund of Ma-
+cau SAR (0145/2023/RIA3), and Young Elite Scientists Sponsor-
+ship Program of China Association of Science and Technology
+(YESS20220372)
+本文责任编委 赫然
+Recommended by Associate Editor HE Ran
+1. 中国科学院自动化研究所多模态人工智能系统全国重点实验
+室 北京 100190    2. 中国科学院自动化研究所复杂系统管理与控
+制国家重点实验室 北京 100190    3. 中国科学院大学人工智能学
+院 北京 100049    4. 北京化工大学信息科学与技术学院 北京
+100029    5. 中国航空系统工程研究所 北京 100029    6. 北京理工
+ 
+ 
+大学信息与电子学院 北京 100081    7. 澳门科技大学创新工程学
+院 澳门 999078    8. 国防科技大学系统工程学院 长沙 410073
+1. State Key Laboratory of Multimodal Artificial Intelligence
+Systems, Institute of Automation, Chinese Academy of Sciences,
+Beijing 100190    2. State Key Laboratory for Management and
+Control of Complex Systems, Institute of Automation, Chinese
+Academy of Sciences, Beijing 100190    3. School of Artificial In-
+telligence, University of Chinese Academy of Sciences, Beijing
+100049    4. College of Information Science and Technology,
+Beijing University of Chemical Technology, Beijing 100029    5. Av-
+iation System Engineering Institute of China, Beijing 100029
+6. School of Information and Electronics, Beijing Institute of
+Technology, Beijing 100081    7. Faculty of Innovation Engineer-
+ing, Macau University of Science and Technology, Macau 999078
+8. College of Systems Engineering, National University of De-
+fense Technology, Changsha 410073
+第 51 卷   第 6 期
+自   动   化   学   报
+Vol. 51, No. 6
+2025 年 6 月
+ACTA AUTOMATICA SINICA
+June, 2025
+
+--- PAGE 2 ---
+在Transformer[1]、深度强化学习(Deep rein-
+forcement learning)[2]、扩散模型(Diffusion mo-
+del)[3] 等算法技术、分布式训练等大算力技术以及
+规模法则(Scaling law[4]) 驱动的大数据技术的协同
+促进下, 大语言模型(Large language model, LLM)
+及基础模型(Foundation models) 已经在内容创作[5]、
+自动驾驶[6]、机器人[7]、医疗[8] 等领域展现出广阔的
+应用潜力[9]. 大模型所具备的高理解力和强泛化性
+极大地促进生产方式的变革, 以大模型为基础的科
+研和产业创新生态得到密切关注. 然而, 随着通用
+大模型在实际场景的应用加深, 其不足之处也逐渐
+显现, 具体而言, 主要包括以下几点:
+1) 知识受限. 大模型的能力受限于其训练过程
+使用的数据集, 在训练完成后知识将固定下来, 无
+法对实时知识和新专业领域知识进行有效掌握. 例
+如, 基于GPT3.5 的ChatGPT 的知识更新截止至
+2021 年9 月[10], 虽然可以通过后期升级更新知识库
+(如GPT4 Turbo 的知识库更新至2023 年4 月[11]),
+但即便如此, 仍然难以满足用户对最新知识获取的
+需求[3, 12]. 此外, 诸如ChatGPT 之类的通用大模型
+对垂直场景和私有领域知识的掌握能力不足, 导
+致其难以直接在专业应用和个性化任务中取得理想
+效果[13].
+2) 迁移障碍. 通用大模型向专用领域迁移时面
+临成本和技术障碍[14], 并存在灾难性遗忘等问题[15].
+通用大模型可以借助微调和提示工程实现能力迁
+移, 但前者需要使用者构建数据和算力平台, 从而
+带来一定的技术和资源障碍, 而且存在较大的隐私
+泄露风险; 后者虽然可以通过零样本学习的方式实
+现能力快速迁移, 但存在着上下文窗口长度受限的
+问题. 虽然目前部分模型已经支持数十甚至上百万
+token 的超长上下文, 却仍然难以满足大规模的信
+息注入需求, 而且在面对“大海捞针” (Needle in
+the heystack1) 的压力测试任务时, 基于长上下文的
+大模型在提取相关信息方面也面临着准确性和效率
+的挑战[16].
+3) 幻觉. 大模型产生与事实、用户指令、上下
+文等不一致的答案的现象称为大模型幻觉. 这种情
+况时有发生, 并给大模型走向实际应用, 尤其是一
+些安全敏感场景, 带来较大阻碍[17].
+检索增强生成(Retrieval-augmented genera-
+tion, RAG) 的提出为解决通用大模型在实际应用
+中存在的上述问题提供了思路[18]. 它通过接入外部
+知识库为大模型提供必要的信息支撑, 并借助信息
+检索技术获取与用户指令或查询相关的上下文信
+息, 实现对原始查询及提示的扩充, 进而增强大模
+型的生成过程. RAG 技术显著改善大模型能力, 为
+推动大模型走向实际应用产生积极作用. 为此, 本
+文从关键技术、典型应用、开源平台以及新架构四
+个主要方面对RAG 技术进行全面综述. 作为对比,
+本文在表1 中总结现有的RAG 综述文章[12, 19−23], 从
+中可以看出, 现有的综述文章虽然涵盖RAG 技术
+中的检索和生成部分, 但对知识库构建方法的介绍
+仍然不足. 此外, 当前综述侧重RAG 在自然语言处
+理(Natural language processing, NLP) 领域的应
+用介绍, 对计算机视觉(Computation vision, CV)
+以及垂直领域(医学、法律、自动驾驶) 中的应用
+尚未进行充分讨论, 同时缺乏对开源RAG 平台的
+总结. 为此, 本文在上述方面进行针对性介绍, 以对
+现有文章形成补充. 本文涵盖数据库构建、检索优
+化方法以及内容生成方法, 形成针对RAG 技术的
+完整技术介绍. 同时, 本文总结RAG 在NLP 和
+CV 以及垂直领域(医学、法律、自动驾驶) 中的应
+用, 并首次汇总热门RAG 开源平台. 此外, 本文给
+出用于提升检索效率和开放性的新型架构. 本文组
+织结构如下: 第1 节介绍基础型RAG 系统(Navie
+RAG[20]) 的架构; 第2 节对其关键技术进行分析和
+综述; 第3 节介绍RAG 在语言、视觉等通用领域以
+及医疗、自动驾驶等专用领域的应用; 第4 节给出
+基于搜索和多级缓存架构的拓展式检索增强技术的
+架构; 第5 节总结全文并对RAG 优势和挑战进行
+展望.
+ 
+1    基础型RAG 的一般架构
+基础型RAG 的架构如图1 所示, 包括三个部
+分: 知识层、检索层和生成层. 知识层旨在将外部信
+息转换为向量型数据库, 从而给大模型提供必要的
+信息支撑. 相比于通用型大模型在训练过程中已经
+使用的海量信息, RAG 额外引入的知识库主要包
+括三方面内容: 实时数据、行业数据以及私有数据,
+分别用于提供对新知识、专业知识和私域知识的连
+接[24]. 向量知识库的构建过程包括数据分块和嵌入
+编码两个部分. 在数据分块过程中, 以不同格式和
+不同模态存储的外部数据将被拆分成一定长度的数
+据段, 以便于后续的编码过程, 同时为检索过程提
+供精确且高相关性的信息片段. 在此基础上, RAG
+采用嵌入机制将数据段编码成向量形式. 经过编码
+的数据段具有更为高级的语义表示, 能够提升检索
+的准确性和相关性. 经过数据分块和嵌入编码之后,
+可以对外部数据构建向量数据库. 检索层主要通过
+ 1 https://github.com/gkamradt/LLMTest_NeedleInAHaystack
+1146
+自       动       化       学       报
+51 卷
+
+--- PAGE 3 ---
+对查询嵌入与向量库文本的相似性度量, 获取查询
+相关的上下文信息. 检索过程首先对输入查询进行
+嵌入编码以获取向量类型的查询表示; 其次, 通过
+语义空间的各类相似性计算方法, 从数据库中选择
+相似性最高的若干上下文, 并根据其索引得到原文
+信息.
+RAG 与单纯基于大模型的生成式问答的不同
+之处在于RAG 对提示工程部分进行增强. 具体而
+言, 检索得到的上下文信息, 将与原始查询信息一
+起嵌入提示模板, 进而送入大模型中. 提示工程的
+设计中通常包含对上下文信息的特别说明, 旨在促
+进大模型对上下文和原始查询的区分能力, 从而更
+好地理解任务需求.
+ 
+2    RAG 关键技术
+本节将从关键技术的角度对进阶式RAG 系统
+展开介绍, 讨论知识库构建技术、信息检索技术和
+内容生成等技术(如图2 所示) 及典型方法. 其中,
+知识库构建和信息检索技术作为RAG 系统最有代
+表性的环节, 提供LLM 所需要的知识源以及与用
+户查询的交互. 为此, 本节将对其进行重点介绍.
+ 
+2.1    知识库构建
+知识库的构建在RAG 任务中具有重要意义[25].
+在对话式人工智能(Artificial intelligence, AI) 中,
+知识库使大模型有能力回答复杂的专业问题, 并增
+强大模型的连续对话能力以及根据用户需求进行答
+案修改的能力, 从而提升系统的智能性. 此外, 基于
+知识库的大模型问答系统还具有更强的可解释性与
+透明度. 大模型在生成回答的同时能够给出回答的
+依据, 从而帮助用户理解为何某个结果被返回, 实
+现系统可解释性和可信度的提升. 按照知识存储的
+特点, 可以将RAG 系统中的知识库划分成三种主
+要类型: 实时型知识库、行业型知识库和私有型知
+识库.
+1) 实时型知识库. 其突出特点是实时更新, 这
+使得大模型能够获取最新的信息, 从而帮助大模型
+理解快速变化的世界(如新闻事件、科技发展等)[26].
+2) 行业型数据库. 其作用是为大模型提供专业
+级知识, 使大模型能更好地理解和解析特定领域和
+任务的查询需求, 并利用知识库中存储的知识进行
+推理, 从而提供符合行业约束和任务需求的回答结
+果. 在跨领域应用中, 通过挂载不同领域的行业知
+识库可以以较小的代价增强通用大模型在医疗[27]、
+法律[28]、金融[29] 等垂直领域提供专业知识问答服务
+的能力.
+3) 私有型知识库. 用来存储涉及个人或组织隐
+私的信息, 例如用户的历史行为和偏好等[30]. 由于
+数据的敏感性, 这部分信息很难直接用于模型的预
+训练或微调过程. 通过基于利用私有知识库的RAG
+系统, 通用大模型可以提供个性化的建议和结果,
+从而提升用户体验.
+在基于RAG 的大模型系统中, 可以使用单一
+知识库, 也可以使用多种不同类型的知识库以提供
+丰富多样的信息. 此外, 还可以通过对知识库进行
+多层级的组织来形成不同信息粒度的知识库(例如
+摘要数据库和原始信息数据库), 从而为高效信息检
+索提供基础. 知识库构建主要包括基于向量数据
+ 
+表 1    RAG 综述文章总结与对比
+Table 1    Summary and comparison of surveys on RAG
+文献
+年份
+RAG 技术点
+RAG 应用领域
+RAG 平台
+新架构
+文献[19]
+2024
+检索、生成
+NLP
+×
+×
+文献[12]
+2024
+架构、学习、检索
+NLP 及下游应用
+×
+×
+文献[20]
+2023
+检索、生成、搜索
+NLP
+×
+×
+文献[21]
+2023
+架构、检索、生成
+NLP 及下游应用
+×
+Module RAG
+文献[22]
+2022
+检索、生成
+NLP 及下游应用
+×
+×
+文献[23]
+2024
+检索、生成
+NLP 及下游应用
+×
+×
+本文
+2024
+知识库、检索、生成
+NLP、CV、垂直应用
+✓
+SAGE
+ 
+实时数据
+行业数据
+私有数据
+数据分块
+嵌入编码
+向量数据库
+嵌入编码
+检索
+上下文信息
+查询
+提示工程
+大模型
+结果 
+知
+识
+层
+检
+索
+层
+生
+成
+层
+ 
+图 1    基础型RAG 的框架
+Fig. 1    The framework of naive RAG
+6 期
+田永林等: 从RAG 到SAGE: 现状与展望
+1147

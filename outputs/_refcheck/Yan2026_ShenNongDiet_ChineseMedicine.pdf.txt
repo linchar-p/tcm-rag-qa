@@ -1,0 +1,205 @@
+
+--- PAGE 1 ---
+Yan et al. Chinese Medicine
+(2026) 21:214
+https://doi.org/10.1186/s13020-026-01505-x
+RESEARCH
+Open Access
+© The Author(s) 2026. Open Access  This article is licensed under a Creative Commons Attribution 4.0 International License, which 
+permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the 
+original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or 
+other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line 
+to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory 
+regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this 
+licence, visit http://​creat​iveco​mmons.​org/​licen​ses/​by/4.​0/. The Creative Commons Public Domain Dedication waiver (http://​creat​iveco​
+mmons.​org/​publi​cdoma​in/​zero/1.​0/) applies to the data made available in this article, unless otherwise stated in a credit line to the data.
+Chinese Medicine
+ShenNongDiet: a medicine diet 
+recommendation system based 
+on graph‑semantic hybrid retrieval 
+and evidence constraint generation
+Xiangying Yan1†, Zhuang Guo1†, Na Lin1 and Yanqiong Zhang1*   
+Abstract 
+Background  Medicinal diet, a core practice in Traditional Chinese medicine (TCM) rooted in the principle of “medi-
+cine and food homology”, offers potential for chronic disease management and sub-health regulation. However, 
+the broader adoption is constrained by fragmented knowledge, poor personalization, and safety risks arising 
+from improper ingredient combinations or constitution-therapy mismatches.
+Objective  We developed and validated ShenNongDiet, a knowledge graph (KG) and retrieval-augmented genera-
+tion (RAG) system for TCM dietary recommendation that explicitly models constitution suitability and ingredient 
+contraindications.
+Methods  A Neo4j KG was constructed from the “Guoyi Jinghua Yao Shan” book series encompassing 3376 medicinal 
+diets, 2110 ingredients, 1176 effects, 1122 population groups, 1078 symptoms, 459 diseases, 38,669 relationships. 
+The system integrates dual-pathway retrieval (symbolic reasoning from KG + dense vector search using Qwen3-
+embedding-8B), RAG-based evidence packaging, and Low-Rank Adaptation (LoRA) fine-tuning of Qwen3-8B on 8509 
+evidence-constrained instruction samples to reduce the risk of the model generating unsupported content. A multi-
+scenario test set was constructed to evaluate system effectiveness and robustness.
+Results  ShenNongDiet achieved Hit@1, Hit@3, and Hit@5 of 84.00%, 90.00%, and 92.67% respectively, with a Mean 
+Reciprocal Rank (MRR) of 0.8778. RAGAs evaluation yielded a faithfulness score of 0.831 and context recall of 0.526. 
+Expert human evaluation further confirmed the system’s strong performance in recommendation accuracy, evidence 
+relevance, and generation faithfulness. Ablation experiments confirmed that the hybrid architecture significantly 
+outperformed every single retrieval channel (P < 0.001), validating the complementary benefit of the symbolic 
+and semantic retrieval.
+Conclusion  This study systematically constructs an explicit-semantics knowledge model of TCM medicinal diet 
+and integrates KG reasoning with language model generation under evidence constraints. ShenNongDiet offers 
+an expandable and safety-constrained solution for intelligent dietary services, facilitating the digital preservation 
+of traditional dietary culture and artificial intelligence-driven personalized health management.
+†Xiangying Yan and Zhuang Guo contributed equally to this work.
+*Correspondence:
+Yanqiong Zhang
+yqzhang@icmm.ac.cn
+Full list of author information is available at the end of the article
+
+--- PAGE 2 ---
+Page 2 of 16
+Yan et al. Chinese Medicine
+(2026) 21:214
+Keywords  Traditional Chinese medicine diet, Knowledge graph, Retrieval-augmented generation, LoRA fine-tuning, 
+Evidence constraints
+Introduction
+Medicinal diet, a core practice in Traditional Chinese 
+Medicine (TCM) rooted in the principle of “medicine 
+and food homology”, is also referred to as “medicated 
+diet” (Yaoshan) by the World Health Organization 
+(WHO). It has long been used for disease prevention, 
+post-treatment recovery, and chronic disease manage-
+ment [1, 2]. However, a growing number of consumers 
+now search for and select medicinal diet information 
+on their own. Unlike the medication process in medical 
+institutions where prescriptions are reviewed by phar-
+macists, consumers often choose medicinal diet with-
+out professional syndrome differentiation guidance or 
+contraindication verification, which may pose potential 
+health risks [3]. Two additional problems compound 
+this situation. First, the semantic gap between everyday 
+language and standard TCM terminology makes it diffi-
+cult for consumers to accurately retrieve medicinal diet 
+information [4]. Second, most publicly available infor-
+mation lacks clear labeling of key safety aspects such 
+as applicable populations and contraindications [5]. In 
+high-risk scenarios such as pregnancy, pediatric use, 
+or allergic constitutions, there are no predictive tools 
+comparable to drug interaction warnings [6]. These 
+problems constitute important research gaps in health 
+informatics and clinical decision support.
+Recent advances in large language models (LLMs) 
+and knowledge graphs (KGs) offer technical support 
+for the recommendation systems of medicinal diets. 
+Li et  al. developed the TCM-DS model based on the 
+DeepSeek-R1 model, achieving the recommendation 
+of medicinal diet based on symptoms and constitu-
+tion through Low-Rank Adaptation (LoRA) fine-tuning 
+and retrieval-augmented generation (RAG) technol-
+ogy, with a recommendation accuracy of 0.9924. How-
+ever, its knowledge base contains only 288 recipes and 
+484 symptoms, and no explicit association between 
+medicinal diets and population-specific contraindi-
+cations has been established [7]. Sha et al. introduced 
+Yaoshi-RAG, a system that leverages a medicinal diet 
+KG containing 25,000 entities and 29,000 triples, and 
+enhances LLMs through uncertainty reasoning and 
+path retrieval, achieving a Hits@1 of 84.2%. Neverthe-
+less, this KG focuses primarily on ingredient-disease 
+associations and lacks structured modeling of complex 
+medicinal diet objects [8]. TCM-KLLaMA incorporates 
+a knowledge injection mechanism of fuzzy matching 
+of synonyms, which can to some extent suppress the 
+model’s hallucination phenomenon [9]. KG‑based 
+question-answering systems and medicinal diet ques-
+tion-answering systems have also demonstrated the 
+potential of integrating KGs with LLMs, but none have 
+systematically addressed the critical issues of safety 
+constraints and evidence traceability in medicinal diet 
+recommendations [10–12]. In summary, existing intel-
+ligent medicinal diet recommendation systems still 
+exhibit clear deficiencies in interpretability and safety.
+The integration of KGs, RAG, and LLMs provides a 
+novel technical approach to tackle these challenges. 
+KGs can structure the relationships among medici-
+nal diets, ingredients, effects, and contraindications, 
+making recommendation results traceable to specific 
+original information and thereby enhancing the inter-
+pretability. Dense vector retrieval can precisely align 
+colloquial queries with standard terminology through 
+semantic embeddings, effectively bridging the termi-
+nology gap. RAG encapsulates retrieved evidence as 
+context information, constraining LLM output through 
+evidence-based reasoning and reducing the occur-
+rence of model hallucinations. Moreover, a safety-first 
+principle can be systematically incorporated into the 
+recommendation ranking and generation via evidence-
+constrained supervised fine-tuning [7–9].
+In response to the progress and limitations of existing 
+work, we constructed and evaluated a graph-semantic 
+hybrid retrieval and evidence-constrained explainable 
+generation system for medicinal diet recommenda-
+tions, named ShenNongDiet. This system is built upon 
+the Guoyi Jinghua Yao Shan book series and includes a 
+Neo4j KG containing 3376 medicinal diets along with 
+multiple entity and relationship types. It integrates core 
+modules, including entity linking, a dual-path retrieval 
+strategy combining symbolic (KG) and dense (vector) 
+retrieval, weighted fusion ranking, evidence encapsula-
+tion, and LoRA-based supervised fine-tuning.
+Using a dedicated evaluation set ShenNongDiet-
+Test and multiple baseline ablation experiments, we 
+assessed the system’s performance in terms of retrieval 
+accuracy, generation faithfulness, and evidence con-
+straints adherence. The aim is to provide a technologi-
+cal framework with traceable evidence for medicinal 
+diet recommendations in consumer health informatics 
+and clinical decision support systems.
+
+--- PAGE 3 ---
+Page 3 of 16
+Yan et al. Chinese Medicine
+(2026) 21:214
+	
+Methods
+Overview of ShenNongDiet recommendation system
+The overall architecture of the intelligent medicinal diet 
+recommendation system mainly includes four modules: 
+KG, retrieval enhancement, rule weighting, and fine-tun-
+ing model, as shown in Fig. 1. Based on the user’s natu-
+ral language description q, the system simultaneously 
+conducts KG query and vector semantic retrieval. The 
+KG query uses an OpenAI GPT-5.4 model to parse the 
+user’s intent in q (disease, symptom, effect, population, 
+or constitution, etc.), and retrieves the KG of medici-
+nal diets based on the parsed entity and their types. The 
+model was selected for this study because of its capabili-
+ties in natural language understanding, multi-condition 
+entity extraction, and structured output generation. It 
+was accessed remotely through a Chat Completions API 
+compatible with the OpenAI API specification, using the 
+gateway routing identifier openai/gpt-5.4. To improve 
+the reproducibility of the study, the same system prompt, 
+user-query template, predefined JSON fields, and post-
+processing procedures were used throughout the experi-
+ments. The decoding parameters were set to temperature 
+= 0.1 and max_tokens = 2048. To avoid missing retrieval 
+results due to terms in q that are not covered by the 
+KG, and to preserve the complete semantic meaning 
+of the user query as much as possible, vector semantic 
+retrieval is performed to encode q into a high-dimen-
+sional vector and retrieve the top-50 candidate results 
+from the text vector database of medicinal diet. Subse-
+quently, the system merges the results from KG retrieval 
+and semantic retrieval. A rule-based weighting module 
+assigns weights of 0.2 and 0.8 to the KG channel and the 
+semantic retrieval channel, respectively, and computes a 
+fused score for each candidate medicinal diet. The top-
+15 ranked items along with their associated evidence are 
+then selected as the context for the generation model, 
+which is the LoRA-fine-tuned Qwen3-8B, to generate the 
+final top-5 recommendations and their corresponding 
+explanations. The entire workflow is implemented using 
+locally deployed Dify 1.13.0 (https://​github.​com/​langg​
+enius/​dify/).
+Data source
+The medicinal diet data used in this study were sourced 
+from the book series Guoyi Jinghua Yao Shan [13–
+21]. After undergoing Optical Character Recognition 
+Fig. 1  Overall architecture of ShenNongDiet. The system processes a user query through two parallel pathways: (1) symbolic retrieval from a Neo4j 
+KG of medicinal diets; (2) dense vector retrieval from a FAISS‑indexed RAG database using Qwen3‑Embedding‑8B. The top‑15 results are then 
+passed to an evidence‑constrained generation module (Qwen3‑8B with LoRA) to produce a structured output including diet name, ingredients, 
+effects, contraindications, and a summary
