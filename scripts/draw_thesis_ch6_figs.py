@@ -135,20 +135,26 @@ def draw_epoch():
 
 
 def draw_retr():
-    """图6.3 检索覆盖天花板与端到端覆盖率对比."""
+    """图6.3 检索覆盖天花板与端到端覆盖率对比（双系列：柱=检索天花板，折线=端到端覆盖率）."""
     schemes = ["top5", "top7", "top10", "termfill", "清洗语料\ntop5"]
     ceil = [0.4561, 0.4996, 0.5364, 0.4794, 0.4632]
+    e2e = [0.3809, 0.3742, 0.3702, 0.3778, 0.3722]
     x = np.arange(len(schemes))
     fig, ax = plt.subplots(figsize=(6.0, 4.2), dpi=220)
     style_ax(ax)
+    # 柱：检索端参考术语召回率（天花板）
     for i, v in enumerate(ceil):
-        ax.bar(x[i], v, width=0.58, facecolor="white", edgecolor=BLACK,
+        ax.bar(x[i], v, width=0.56, facecolor="white", edgecolor=BLACK,
                linewidth=1.0, hatch="///", zorder=2)
-        ax.text(x[i], v + 0.008, "{:.3f}".format(v), ha="center", va="bottom",
-                fontsize=FS - 1.0, color=BLACK, zorder=3)
-    # 端到端覆盖率持平线（约0.38）；用图例说明，避免文字压住柱体
-    ax.axhline(0.3792, color=BLACK, lw=1.6, ls="--", zorder=4,
-               label="端到端术语覆盖率约0.38（各方案持平）")
+        ax.text(x[i], v + 0.010, "{:.3f}".format(v), ha="center", va="bottom",
+                fontsize=FS - 1.5, color=BLACK, zorder=3)
+    # 折线：端到端术语覆盖率（实测，ep003 batch2 统一口径）
+    ax.plot(x, e2e, color=BLACK, lw=1.8, ls="-", marker="o", markersize=5.5,
+            markerfacecolor=BLACK, markeredgecolor=BLACK, zorder=5)
+    for i, v in enumerate(e2e):
+        ax.text(x[i], v - 0.024, "{:.3f}".format(v), ha="center", va="top",
+                fontsize=FS - 1.5, color=BLACK, zorder=6,
+                bbox=dict(facecolor="white", edgecolor="none", pad=0.6))
     ax.set_xticks(x)
     ax.set_xticklabels(schemes, fontsize=FS - 1.0, color=BLACK)
     ax.set_ylabel("参考术语召回率 / 覆盖率", fontsize=FS - 0.5, color=BLACK)
@@ -159,9 +165,9 @@ def draw_retr():
     from matplotlib.patches import Patch
     from matplotlib.lines import Line2D
     handles = [Patch(facecolor="white", edgecolor=BLACK, hatch="///",
-                     label="检索参考术语召回率"),
-               Line2D([0], [0], color=BLACK, lw=1.6, ls="--",
-                      label="端到端覆盖率约0.38（持平）")]
+                     label="检索参考术语召回率（天花板）"),
+               Line2D([0], [0], color=BLACK, lw=1.8, ls="-", marker="o",
+                      markersize=5.5, label="端到端术语覆盖率（实测）")]
     ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, -0.19),
               frameon=False, fontsize=FS - 1.0, labelcolor=BLACK, ncol=1)
     fig.subplots_adjust(left=0.145, right=0.975, top=0.90, bottom=0.24)

@@ -32,7 +32,9 @@ SYS = "你是专业的中医药领域智能问答助手。请严格依据【参�
 CTX_FILES = {
     "top5": "rag_contexts_v2.jsonl",
     "top7": "rag_contexts_v2_top7.jsonl",
+    "top10": "rag_contexts_v2_top10.jsonl",
     "termfill": "rag_contexts_v2_termfill.jsonl",
+    "clean": "rag_contexts_clean.jsonl",
 }
 
 
@@ -42,6 +44,10 @@ def parse():
     p.add_argument("--batch", type=int, default=4)
     p.add_argument("--seed", type=int, default=20261110)
     p.add_argument("--tag", type=str, default="_retev120")
+    p.add_argument("--arms", type=str, default="rag_only,ft_rag",
+                   help="逗号分隔的评测arm，默认rag_only,ft_rag；仅补端到端覆盖率可设ft_rag")
+    p.add_argument("--strategies", type=str, default="",
+                   help="逗号分隔的context策略，默认全部；如 top5,top10")
     return p.parse_args()
 
 
@@ -77,7 +83,14 @@ def main():
     base.eval()
 
     out = {}
+    out_path = os.path.join(BASE, "outputs", "exp50", f"retrieval_eval{a.tag}.json")
+    # 增量模式：若结果文件已存在且只跑指定策略，则保留已有策略结果
+    if a.strategies and os.path.exists(out_path):
+        out = json.load(open(out_path, encoding="utf-8"))
+    want = [x.strip() for x in a.strategies.split(",") if x.strip()] if a.strategies else list(CTX_FILES)
     for strat, fn in CTX_FILES.items():
+        if strat not in want:
+            continue
         ctx = load_ctx(fn)
         prompts, metas = [], []
         for it in ev:
@@ -92,7 +105,9 @@ def main():
             metas.append({"qid": it["qid"], "reference": it["reference"],
                           "context": ctx_text, "n_chunks": len(chunks), "retr": rm})
         arm_res = {}
-        for arm_name, model in [("rag_only", base), ("ft_rag", ft)]:
+        arm_models = {"rag_only": base, "ft_rag": ft}
+        for arm_name in [x.strip() for x in a.arms.split(",") if x.strip()]:
+            model = arm_models[arm_name]
             t0 = time.time()
             outs = X.generate(model, tok, prompts, a.batch, 256)
             recs = []
@@ -114,9 +129,11 @@ def main():
                 strat, arm_name, s["term_coverage"], s["rougeL_f1"],
                 s["halluc_per_answer"], s["composite"]), flush=True)
         out[strat] = arm_res
+        # 每完成一套立即落盘，防止后续长上下文批次出错导致已完成结果丢失
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, indent=2)
+        print("已落盘:", out_path, flush=True)
 
-    with open(os.path.join(BASE, "outputs", "exp50", f"retrieval_eval{a.tag}.json"), "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
     print("输出:", f"outputs/exp50/retrieval_eval{a.tag}.json", flush=True)
 
 
