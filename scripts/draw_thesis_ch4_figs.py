@@ -66,9 +66,9 @@ def new_ax(w, h, xlim=(0, 100), ylim=(0, 100)):
     return fig, ax
 
 
-def save(fig, name):
+def save(fig, name, pad=0.04):
     path = os.path.join(OUT, name)
-    fig.savefig(path, facecolor="white", bbox_inches="tight", pad_inches=0.04)
+    fig.savefig(path, facecolor="white", bbox_inches="tight", pad_inches=pad)
     plt.close(fig)
     return path
 
@@ -161,7 +161,8 @@ def draw_db():
 
 def draw_seq():
     """图4.3 问答处理时序：七个参与方，纵向生命线。"""
-    fig, ax = new_ax(6.0, 6.2)
+    # 放宽xlim至(-4,106)，使最左(-0.2)与最右(103.2)方框完整落在坐标内不被裁切
+    fig, ax = new_ax(6.0, 6.2, xlim=(-4, 106))
     actors = ["用户", "Gradio UI", "分诊层", "检索层", "生成层", "依据层", "SQLite"]
     xs = [7, 22, 37, 52, 67, 82, 96]
     for x, name in zip(xs, actors):
@@ -189,7 +190,7 @@ def draw_seq():
 
     note(ax, 50, 16, "分诊卡片置于依据面板最前：先告知处置动作，再给辨证依据；", fs=9.8, ha="center")
     note(ax, 50, 10, "依据层为确定性规则，不调用生成模型，不引入新的幻觉。", fs=9.8, ha="center")
-    return save(fig, "fig_ch4_seq.png")
+    return save(fig, "fig_ch4_seq.png", pad=0.12)
 
 
 def draw_proto():
